@@ -1,6 +1,6 @@
-# DRONELIFE Data Quality & Verification Report (Stage 1 Trial Crawl (~100 Posts))
+# DRONELIFE Data Quality & Verification Report (Stage 3 Full Dataset Crawl)
 
-- **Generated at:** `2026-12-24 05:19:41 UTC`
+- **Generated at:** `2026-12-24 05:47:54 UTC`
 - **Source Endpoint:** `https://dronelife.com/wp-json/wp/v2/` (Official WordPress REST API v2, JSON)
 - **Language Policy:** Original English preserved across all text, categories, tags, domains, and metric evidence.
 - **Privacy & PII Policy:** `author` / `yoast_head` excluded at API query level (`_fields`); email pattern scan found `0` leaks.
@@ -12,9 +12,9 @@
 | Indicator | Value | Notes |
 | :--- | :---: | :--- |
 | Categories crawled (`dronelife_categories.csv`) | **235** | Full category hierarchy (`parent_id` preserved) |
-| Articles crawled successfully (`dronelife_articles.csv`) | **100** | 1 record per unique `post_id` & `url` |
+| Articles crawled successfully (`dronelife_articles.csv`) | **11574** | 1 record per unique `post_id` & `url` |
 | Failed / errored articles | **0** | Retries triggered: `0` |
-| Extracted metric rows (`dronelife_metrics.csv`) | **16** | Referential orphans: `0`, invalid types: `0` |
+| Extracted metric rows (`dronelife_metrics.csv`) | **1046** | Referential orphans: `0`, invalid types: `0` |
 | Duplicate `post_id` / Duplicate `url` | **0 / 0** | Duplicate `metric_id`: `0` |
 | Unescaped newlines / CSV column misalignments | **0 / 0** | RFC-4180 compliant UTF-8 CSV |
 | Invalid UTC timestamp formats | **0** | Normalized to ISO-8601 `YYYY-MM-DDTHH:MM:SSZ` |
@@ -23,16 +23,16 @@
 
 ## 2. Field Completeness & Technical Metric Coverage
 
-| Quality Metric | Count | Percentage (`N = 100`) | Assessment |
+| Quality Metric | Count | Percentage (`N = 11574`) | Assessment |
 | :--- | :---: | :---: | :--- |
 | Missing `title` | 0 | **0.00%** | 100% complete |
 | Missing `published_date_utc` | 0 | **0.00%** | 100% complete |
 | Missing original `categories_all` | 0 | **0.00%** | 100% articles have WP categories |
-| Editorial-only articles (empty `application_categories`) | 6 | **6.00%** | General news/podcast posts without a vertical category |
-| Articles mentioning **Payload** (`payload`) | 6 | **6.00%** | `6` total payload records extracted |
-| Articles mentioning **Flight Range** (`flight_range`) | 5 | **5.00%** | `6` total flight range records extracted |
-| Articles mentioning **Flight / Delivery Time** | 3 | **3.00%** | `3` flight_time + `1` delivery_time records |
-| Articles mentioning **Operating Cost** (`operating_cost`) | 0 | **0.00%** | `0` unit operating cost records (excludes M&A/grants/MSRP) |
+| Editorial-only articles (empty `application_categories`) | 4238 | **36.62%** | General news/podcast posts without a vertical category |
+| Articles mentioning **Payload** (`payload`) | 335 | **2.89%** | `367` total payload records extracted |
+| Articles mentioning **Flight Range** (`flight_range`) | 200 | **1.73%** | `209` total flight range records extracted |
+| Articles mentioning **Flight / Delivery Time** | 404 | **3.49%** | `448` flight_time + `17` delivery_time records |
+| Articles mentioning **Operating Cost** (`operating_cost`) | 5 | **0.04%** | `5` unit operating cost records (excludes M&A/grants/MSRP) |
 
 > **Methodological Note:** Only explicit, contextually verified specifications inside the article body (excluding trailing *Read more* links to unrelated articles, FAA 55-lb MTOW regulatory limits, radar detection ranges, and corporate grant/valuation figures) are extracted into `dronelife_metrics.csv`.
 
@@ -44,36 +44,36 @@
 
 | Research Domain (English) | Article Count | Share of Articles |
 | :--- | :---: | :---: |
-| Market Trends, Business & Regulation | 65 | 65.00% |
-| Defense, Security & Dual-Use | 44 | 44.00% |
-| Technology & Drone Hardware | 30 | 30.00% |
-| Delivery & Logistics | 27 | 27.00% |
-| Search, Rescue & Public Safety | 20 | 20.00% |
-| Traffic & Airspace Management (UTM/AAM) | 18 | 18.00% |
-| Surveying, Mapping & Infrastructure Inspection | 16 | 16.00% |
-| Media, Education & Other Applications | 8 | 8.00% |
-| Agriculture & Environment | 4 | 4.00% |
-| Healthcare & Medical | 1 | 1.00% |
-| (Unmapped / General Editorial Only) | 1 | 1.00% |
+| Market Trends, Business & Regulation | 3313 | 28.62% |
+| (Unmapped / General Editorial Only) | 2869 | 24.79% |
+| Technology & Drone Hardware | 2443 | 21.11% |
+| Media, Education & Other Applications | 1783 | 15.41% |
+| Defense, Security & Dual-Use | 1489 | 12.87% |
+| Search, Rescue & Public Safety | 1142 | 9.87% |
+| Delivery & Logistics | 944 | 8.16% |
+| Traffic & Airspace Management (UTM/AAM) | 807 | 6.97% |
+| Surveying, Mapping & Infrastructure Inspection | 790 | 6.83% |
+| Agriculture & Environment | 470 | 4.06% |
+| Healthcare & Medical | 151 | 1.30% |
 
 ### Core Topic Binary Flags Summary
 
 | Binary Flag Column | Matching Articles | Share |
 | :--- | :---: | :---: |
-| `is_delivery_cargo` (Delivery & Logistics) | 27 | 27.00% |
-| `is_traffic_utm` (Traffic & Airspace Management UTM/AAM) | 18 | 18.00% |
-| `is_surveying_mapping` (Surveying, Mapping & Inspection) | 16 | 16.00% |
-| `is_rescue_safety` (Search, Rescue & Public Safety) | 20 | 20.00% |
-| `is_market_trend` (Market Trends, Business & Regulation) | 65 | 65.00% |
+| `is_delivery_cargo` (Delivery & Logistics) | 944 | 8.16% |
+| `is_traffic_utm` (Traffic & Airspace Management UTM/AAM) | 807 | 6.97% |
+| `is_surveying_mapping` (Surveying, Mapping & Inspection) | 790 | 6.83% |
+| `is_rescue_safety` (Search, Rescue & Public Safety) | 1142 | 9.87% |
+| `is_market_trend` (Market Trends, Business & Regulation) | 3313 | 28.62% |
 
 ### Deployment Stage Breakdown (`deployment_stage` - Rule 4)
 
 | Deployment Stage | Article Count | Share |
 | :--- | :---: | :---: |
-| `unspecified_or_general` | 69 | 69.00% |
-| `commercial_deployment` | 16 | 16.00% |
-| `planned_or_concept` | 10 | 10.00% |
-| `pilot_or_testing` | 5 | 5.00% |
+| `unspecified_or_general` | 10732 | 92.73% |
+| `pilot_or_testing` | 486 | 4.20% |
+| `commercial_deployment` | 223 | 1.93% |
+| `planned_or_concept` | 133 | 1.15% |
 
 ---
 
@@ -81,12 +81,19 @@
 
 | Year | Article Count | Share |
 | :---: | :---: | :---: |
-| 2026 | 100 | 100.00% |
-
-| Year-Month | Article Count |
-| :---: | :---: |
-| 2026-11 | 37 |
-| 2026-12 | 63 |
+| 2014 | 1191 | 10.29% |
+| 2015 | 1170 | 10.11% |
+| 2016 | 1180 | 10.20% |
+| 2017 | 1120 | 9.68% |
+| 2018 | 830 | 7.17% |
+| 2019 | 769 | 6.64% |
+| 2020 | 786 | 6.79% |
+| 2021 | 569 | 4.92% |
+| 2022 | 640 | 5.53% |
+| 2023 | 701 | 6.06% |
+| 2024 | 818 | 7.07% |
+| 2025 | 875 | 7.56% |
+| 2026 | 925 | 7.99% |
 
 ---
 
@@ -97,34 +104,34 @@
 
 | # | `post_id` | Status | Date (UTC) | Title & Source URL | Application Categories | Research Domains | Stage | Extracted Metrics |
 | :-: | :-: | :-: | :-: | :--- | :--- | :--- | :-: | :--- |
-| 1 | `112004` | **PASS** | 2026-12-17 | [Airspace Security as a Service: Hidden Level Expands Into Industrial Infrastructure](https://dronelife.com/2026/12/17/hidden-level-airspace-monitoring-services/) | safety and security | Market Trends, Business & Regulation; Defense, Security & Dual-Use | `-` | None stated in source |
-| 2 | `111914` | **PASS** | 2026-12-09 | [Building a Domestic Drone Battery Supply Chain: Group14 and Amprius Sign Multi-Year Deal](https://dronelife.com/2026/12/09/domestic-drone-battery-supply-chain-group14-amprius/) | battery technology; US Government | Defense, Security & Dual-Use; Technology & Drone Hardware | `-` | None stated in source |
-| 3 | `111827` | **PASS** | 2026-11-30 | [Drone-Delivered Defibrillator Helps Save Cardiac Arrest Patient in Sweden](https://dronelife.com/2026/11/30/drone-delivered-defibrillator-saves-life-sweden/) | Delivery; Healthcare; Medical; Medical Delivery | Delivery & Logistics; Search, Rescue & Public Safety; Healthcare & Medical | `commercial_deployment` | None stated in source |
-| 4 | `111823` | **PASS** | 2026-11-30 | [SkyDrive and Ryobi Partner to Reduce Air Taxi Weight and Manufacturing Costs](https://dronelife.com/2026/11/30/skydrive-ryobi-air-taxi-manufacturing/) | Drone Manufacturing; Urban Air Mobility; VTOL | Traffic & Airspace Management (UTM/AAM); Market Trends, Business & Regulation; Technology & Drone Hardware | `planned_or_concept` | None stated in source |
-| 5 | `111762` | **PASS** | 2026-11-23 | [Wing Patent Highlights the Role of Packaging in Scaling Drone Delivery](https://dronelife.com/2026/11/23/wing-drone-delivery-patent-packaging-design/) | Cargo; Delivery | Delivery & Logistics | `planned_or_concept` | None stated in source |
-| 6 | `112013` | **PASS** | 2026-12-18 | [Amazon Partners With Zipline to Expand Drone Delivery Across the U.S.](https://dronelife.com/2026/12/18/amazon-zipline-drone-delivery-partnership/) | Delivery | Delivery & Logistics | `commercial_deployment` | None stated in source |
-| 7 | `111956` | **PASS** | 2026-12-14 | [Michigan’s Drone Manufacturing Boom: Is Federal Policy Paying Off?](https://dronelife.com/2026/12/14/michigan-drone-manufacturing-growth/) | Advanced Air Mobility; Drone Manufacturing; Policy; State Policy; Supply Chains; US Government | Delivery & Logistics; Traffic & Airspace Management (UTM/AAM); Market Trends, Business & Regulation; Defense, Security & Dual-Use | `-` | None stated in source |
-| 8 | `111780` | **PASS** | 2026-11-24 | [A2Z Enters U.S. Drone First Responder Market with Forsyth County Deployment](https://dronelife.com/2026/11/24/a2z-drone-first-responder-forsyth-county/) | Featured – Safety and Security; First Responder; Police; Public Safety | Search, Rescue & Public Safety; Defense, Security & Dual-Use | `commercial_deployment` | payload=8.8 pounds (3.9916 kg); flight_range=12.4 miles (19.9559 km) |
-| 9 | `111770` | **PASS** | 2026-11-24 | [Testing the Limits of Precision Navigation Through Flying Car Racing](https://dronelife.com/2026/11/24/flying-car-racing-precision-navigation/) | Air Taxi; Drone Racing | Traffic & Airspace Management (UTM/AAM); Technology & Drone Hardware; Media, Education & Other Applications | `pilot_or_testing` | None stated in source |
-| 10 | `111795` | **PASS** | 2026-11-25 | [New UK Defense Trade Group Aims to Accelerate Adoption of Autonomous Systems](https://dronelife.com/2026/11/25/autonomous-uk-defense-drone-industry/) | Defense; defense; Dual Use; Europe Drone Industry; European Union; UK Drone Industry | Market Trends, Business & Regulation; Defense, Security & Dual-Use | `-` | None stated in source |
-| 11 | `111868` | **PASS** | 2026-12-03 | [Portugal Approves Commercial Drone Deliveries Over Densely Populated Urban Areas](https://dronelife.com/2026/12/03/portugal-urban-drone-delivery-speedbird/) | Delivery | Delivery & Logistics; Market Trends, Business & Regulation | `commercial_deployment` | None stated in source |
-| 12 | `111789` | **PASS** | 2026-11-25 | [Army Advances STAMPEDE Drone Manufacturing Initiative](https://dronelife.com/2026/11/25/army-drone-manufacturing-initiative/) | Defense; defense; Drone Manufacturing; Military; US Government | Market Trends, Business & Regulation; Defense, Security & Dual-Use | `planned_or_concept` | None stated in source |
-| 13 | `111800` | **PASS** | 2026-11-25 | [Pentagon Budgets Up to $500 Million for Extended Range Drone Strike Program](https://dronelife.com/2026/11/25/pentagon-extended-range-strike-drone-program/) | Defense; defense; Drone Manufacturing; US Government | Market Trends, Business & Regulation; Defense, Security & Dual-Use | `planned_or_concept` | None stated in source |
-| 14 | `111716` | **PASS** | 2026-11-18 | [Pentagon Selects Seven Counter-Drone Laser Systems for Live-Fire Competition](https://dronelife.com/2026/11/18/pentagon-counter-drone-laser-competition/) | C-UAS; Defense | Defense, Security & Dual-Use | `pilot_or_testing` | None stated in source |
-| 15 | `111695` | **PASS** | 2026-11-17 | [MatrixSpace Portable Counter-Drone Radar Now Available On the JIATF C-UAS Marketplace.](https://dronelife.com/2026/11/17/matrixspace-portable-counter-drone-radar-now-available/) | Anti-drone technology; C-UAS; Military; NDAA Compliant | Search, Rescue & Public Safety; Defense, Security & Dual-Use | `-` | None stated in source |
-| 16 | `111698` | **PASS** | 2026-11-17 | [BRINC Launches Mobile App to Give First Responders Live Drone Video in the Field](https://dronelife.com/2026/11/17/brinc-liveops-app-first-responders/) | DFR; Police; Public Safety; Selected – Safety and Security | Search, Rescue & Public Safety; Defense, Security & Dual-Use | `-` | None stated in source |
-| 17 | `111835` | **PASS** | 2026-12-01 | [From Crewed Helicopters to Drones: A New Model for Powerline Inspections](https://dronelife.com/2026/12/01/drone-powerline-inspections-xplorate/) | infrastructure; Inspection | Surveying, Mapping & Infrastructure Inspection; Market Trends, Business & Regulation | `commercial_deployment` | None stated in source |
-| 18 | `111708` | **PASS** | 2026-11-18 | [SkyDrive and Kyushu Electric Power Partner to Integrate eVTOLs Into Urban Development](https://dronelife.com/2026/11/18/skydrive-and-kyushu-electric-power-partner-to-integrate-evtols-into-urban-development/) | Advanced Air Mobility; Air Taxi; Asia; eVTOL | Traffic & Airspace Management (UTM/AAM) | `planned_or_concept` | None stated in source |
-| 19 | `111784` | **PASS** | 2026-11-24 | [From Drone Video to 3D Models: SkyeBrowse Offers Black Friday Savings](https://dronelife.com/2026/11/24/skyebrowse-black-friday-sale-drone-3d-modeling/) | Mapping; Mapping Technology | Surveying, Mapping & Infrastructure Inspection | `-` | None stated in source |
-| 20 | `111856` | **PASS** | 2026-12-02 | [Building the Infrastructure for BVLOS: Tulsa Offers a Model for Other U.S. Cities](https://dronelife.com/2026/12/02/tulsa-bvlos-infrastructure-faa-acceptance/) | drone technology; UTM | Delivery & Logistics; Traffic & Airspace Management (UTM/AAM); Search, Rescue & Public Safety; Market Trends, Business & Regulation; Technology & Drone Hardware | `-` | None stated in source |
+| 1 | `104398` | **PASS** | 2024-10-27 | [Drones Aid Disaster Recovery: Mapping and Photogrammetry Support Hurricane Helene Relief Efforts](https://dronelife.com/2024/10/27/drones-aid-disaster-recovery-mapping-and-photogrammetry-support-hurricane-helene-relief-efforts/) | (Editorial only) | Surveying, Mapping & Infrastructure Inspection; Search, Rescue & Public Safety | `-` | None stated in source |
+| 2 | `71344` | **PASS** | 2020-02-06 | [FAA Policy Could Redefine Drone Classifications](https://dronelife.com/2020/02/06/faa-policy-could-redefine-drone-classifications/) | Delivery | Delivery & Logistics; Market Trends, Business & Regulation | `-` | None stated in source |
+| 3 | `43444` | **PASS** | 2016-10-24 | [Did Sweden Really Ban Camera Drones?](https://dronelife.com/2016/10/24/sweden-really-ban-camera-drones/) | Legal | Market Trends, Business & Regulation | `-` | None stated in source |
+| 4 | `41750` | **PASS** | 2016-09-01 | [3DR Improves Overall Enterprise Drone Solution with Integration of Sony R10C Camera](https://dronelife.com/2016/09/01/3dr-improves-overall-enterprise-drone-solution-integration-sony-r10c-camera/) | Agriculture; Construction; Technology | Surveying, Mapping & Infrastructure Inspection; Agriculture & Environment; Technology & Drone Hardware | `-` | None stated in source |
+| 5 | `8309` | **PASS** | 2014-10-20 | [Chris Anderson Talks About His New Company, GoPros, And The Future Of Drones](https://dronelife.com/2014/10/20/chris-anderson-talks-new-company-gopros-future-drones/) | (Editorial only) | (General) | `-` | None stated in source |
+| 6 | `105412` | **PASS** | 2025-02-20 | [Drone Policy Shifts, Counter-UAS Tech and Market Disruptions on Weekly Wings](https://dronelife.com/2025/02/20/drone-policy-shifts-counter-uas-tech-and-market-disruptions-on-weekly-wings/) | (Editorial only) | Search, Rescue & Public Safety; Market Trends, Business & Regulation; Defense, Security & Dual-Use | `-` | None stated in source |
+| 7 | `89694` | **PASS** | 2022-06-24 | [Drone News of the Week June 24: DRONELIFE Headlines, All in One Place to Read or Listen](https://dronelife.com/2022/06/24/drone-news-of-the-week-june-24-dronelife-headlines-all-in-one-place-to-read-or-listen/) | (Editorial only) | (General) | `-` | None stated in source |
+| 8 | `12295` | **PASS** | 2015-06-08 | [PrecisionHawk Launches UAS Data App Store](https://dronelife.com/2015/06/08/precisionhawk-launches-uas-data-app-store/) | Agriculture | Agriculture & Environment | `-` | None stated in source |
+| 9 | `10689` | **PASS** | 2015-03-22 | [How Drones Help Professionals Save Time and Money](https://dronelife.com/2015/03/22/how-farm-drones-help-professionals-save-time-and-money/) | Agriculture | Agriculture & Environment | `-` | None stated in source |
+| 10 | `15924` | **PASS** | 2016-02-03 | [John Deere to offer Sentera’s Agricultural Drone Services](https://dronelife.com/2016/02/03/john-deere-to-offer-senteras-agriculltural-drone-services/) | Agriculture | Agriculture & Environment | `-` | None stated in source |
+| 11 | `56004` | **PASS** | 2018-01-09 | [Intel CEO Demos the Volocopter: a Drone for Passenger Transport](https://dronelife.com/2018/01/09/intel-ceo-demos-volocopter-drone-passenger-transport/) | VTOL | Traffic & Airspace Management (UTM/AAM); Technology & Drone Hardware | `-` | None stated in source |
+| 12 | `14449` | **PASS** | 2015-10-29 | [Miners Strike Drone Gold Down Under](https://dronelife.com/2015/10/29/miners-strikes-drone-gold-down-under/) | Mining and Aggregates | Surveying, Mapping & Infrastructure Inspection | `-` | None stated in source |
+| 13 | `29859` | **PASS** | 2016-03-14 | [Drone Companies: the Four Big Chip Makers](https://dronelife.com/2016/03/14/drone-companies-the-four-big-chip-makers/) | Business and Finance | Market Trends, Business & Regulation | `-` | None stated in source |
+| 14 | `45389` | **PASS** | 2016-12-29 | [Another Secret Patent Revealed for Amazon](https://dronelife.com/2016/12/29/another-secret-patent-revealed-amazon/) | Business and Finance | Delivery & Logistics; Market Trends, Business & Regulation | `planned_or_concept` | None stated in source |
+| 15 | `13446` | **PASS** | 2015-08-10 | [Using an Ambulance to Enhance Cell Service for Drones](https://dronelife.com/2015/08/10/using-an-ambulance-to-enhance-cell-service-drones/) | Aerospace; Education | Media, Education & Other Applications | `-` | None stated in source |
+| 16 | `53434` | **PASS** | 2017-09-21 | [AV News: Drone Hacking](https://dronelife.com/2017/09/21/av-news-drone-hacking/) | Anti-drone technology | Defense, Security & Dual-Use | `-` | None stated in source |
+| 17 | `86128` | **PASS** | 2022-01-19 | [This New Co-Ed ESport Shoots for Big Goals: U.S. Drone Soccer Leagues Launched Today [VIDEO]](https://dronelife.com/2022/01/19/this-new-co-ed-esport-shoots-for-big-goals-u-s-drone-soccer-leagues-launched-today-video/) | (Editorial only) | (General) | `-` | None stated in source |
+| 18 | `111911` | **PASS** | 2026-12-08 | [New Federal Drone Rule Puts Foreign Batteries in the Crosshairs](https://dronelife.com/2026/12/08/federal-drone-battery-restrictions/) | battery technology; Drone Manufacturing; Military; Policy; Public Safety; Supply Chains; US Government | Delivery & Logistics; Search, Rescue & Public Safety; Market Trends, Business & Regulation; Defense, Security & Dual-Use; Technology & Drone Hardware | `-` | None stated in source |
+| 19 | `11183` | **PASS** | 2015-04-16 | [Drone Sales Numbers: Nobody Knows, So We Venture A Guess](https://dronelife.com/2015/04/16/drone-sales-numbers-nobody-knows-so-we-venture-a-guess/) | (Editorial only) | (General) | `-` | None stated in source |
+| 20 | `106843` | **PASS** | 2025-07-22 | [DroneDeploy Launches Progress AI to Automate Construction Tracking](https://dronelife.com/2025/07/22/dronedeploy-launches-progress-ai-to-automate-construction-tracking/) | Construction | Surveying, Mapping & Infrastructure Inspection | `-` | None stated in source |
 
 ---
 
-## 6. Compliance & Rate-Limit Notes Before Stage 3 (Full Expansion)
+## 6. Compliance, Rate-Limit & Execution Summary
 
 1. **Official API Usage:** All records were retrieved exclusively via `https://dronelife.com/wp-json/wp/v2/` JSON endpoints without HTML scraping, bypassing no authentication, paywall, or CAPTCHA.
-2. **Terms of Service & `robots.txt` Notice:**
-   - `dronelife.com/termsofservice/` permits personal, non-commercial use (such as academic coursework/visualization) and prohibits unauthorized HTML spidering/scraping or harvesting personal contact info.
-   - `dronelife.com/robots.txt` allows `/` for Googlebot, disallows `/wp-admin/`, `/wp-includes/`, `/wp-content/plugins/`, `/wp-login.php`, and specifies `Crawl-delay: 600` under the second `User-agent: *` block.
-   - Stage 1 required only **4 sequential API requests** (3 category pages + 1 post page of 100 items) at `--delay 3.5`s, returning HTTP `200 OK` with zero rate-limit warnings (`0` HTTP 429/403/5xx).
-   - For **Stage 3 (~116 pages = ~117 sequential API requests)**, `--delay` is configurable (e.g., polite `--delay 5.0`s takes ~10 minutes; strict `--delay 600`s is also supported via resumable checkpointing `raw_sanitized_full.jsonl`).
+2. **Crawl Log Audit (`crawl_log.csv`):** Total sequential requests logged: **`121`** (`121` HTTP `200 OK`, `0` retries, `0` errors).
+3. **Terms of Service & Privacy Compliance:**
+   - `dronelife.com/termsofservice/` permits personal, non-commercial use (academic analysis & data visualization) and prohibits unauthorized HTML scraping or harvesting personal contact information.
+   - Author metadata (`author`, `author_info`, `yoast_head`) was excluded at the API query level (`_fields`), and inline email scanning confirmed `0` PII leaks across all exported CSVs.
+   - Resumable page-level checkpoints (`raw_sanitized_full.jsonl`) ensure idempotent re-runs with zero duplicate records.

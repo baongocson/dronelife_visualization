@@ -535,19 +535,21 @@ RE_PAYLOAD_PATTERNS: List[Tuple[re.Pattern, str]] = [
 ]
 
 # 2. Flight Range: requires explicit flight range / operational radius / flying distance context;
-#    excludes speed (/h, per hour, mph) and radar/sensor detection/instrumented range.
+#    excludes speed (/h, per hour, mph), radar detection range, spectral wavelength (nm), and radio/video transmission link range.
 RE_RANGE_EXC_CONTEXT = re.compile(
-    r"\b(?:detection|instrumented|radar|jamming|tracking)\s+range\b", re.IGNORECASE
+    r"\b(?:detection|instrumented|radar|jamming|tracking|spectral|wavelength|dynamic|temperature|frequency|transmission|video\s+transmission|ocusync|lightbridge)\s+(?:system|range)?\b",
+    re.IGNORECASE,
 )
 RE_RANGE_PATTERNS: List[Tuple[re.Pattern, str]] = [
     (
         re.compile(
-            rf"\b(?:max(?:imum)?\s+(?:flight\s+)?range\s+of|flight\s+range\s+of|"
-            rf"operational\s+range\s+of|tactical\s+range\s+of|delivery\s+range\s+of|delivery\s+radius\s+of|"
-            rf"observation\s+flight\s+range\s+of|range\s+of|"
+            rf"\b(?:max(?:imum)?\s+(?:flight\s+)?range\s+(?:of|exceeding)|flight\s+range\s+(?:of|exceeding)|"
+            rf"operational\s+range\s+(?:of|exceeding)|tactical\s+range\s+of|delivery\s+range\s+of|"
+            rf"(?:delivery|service|operating|operational)\s+radius\s+of|"
+            rf"observation\s+flight\s+range\s+of|range\s+(?:of|exceeding)|"
             rf"flying\s+distances?\s+of|fly\s+distances?\s+of|over\s+distances?\s+of)"
             rf"(?:\s+(?:up\s+to|over|more\s+than|approximately|about|around))?"
-            rf"\s+({NUM_PAT})\s*(kilometers?|kilometres?|km|miles?|nautical\s+miles?|nm)\b"
+            rf"\s+({NUM_PAT})\s*(kilometers?|kilometres?|km|miles?|nautical\s+miles?)\b"
             rf"(?!\s*(?:per\s+hour|/h|/hr|ph\b|squared|sq\b))",
             re.IGNORECASE,
         ),
@@ -555,8 +557,8 @@ RE_RANGE_PATTERNS: List[Tuple[re.Pattern, str]] = [
     ),
     (
         re.compile(
-            rf"\b({NUM_PAT})\s*(?:-|\s+)(kilometer|kilometre|km|mile|nautical\s+mile|nm)s?"
-            rf"\s+(?:flight\s+range|operational\s+range|tactical\s+range|delivery\s+range|delivery\s+radius|operating\s+radius)\b",
+            rf"\b({NUM_PAT})\s*(?:-|\s+)(kilometer|kilometre|km|mile|nautical\s+mile)s?"
+            rf"\s+(?:flight\s+range|operational\s+range|tactical\s+range|delivery\s+range|delivery\s+radius|service\s+radius|operating\s+radius)\b",
             re.IGNORECASE,
         ),
         "high",
@@ -586,13 +588,17 @@ RE_FLIGHT_TIME_PATTERNS: List[Tuple[re.Pattern, str]] = [
     ),
 ]
 
-# 4. Delivery Time
+# 4. Delivery Time (physical drone package/medical/order delivery; excludes software/report/project deliverable turnaround)
+RE_DELIVERY_EXC_CONTEXT = re.compile(
+    r"\b(?:custom\s+reports?|project\s+delivery|generated\s+maps|data\s+delivery|software)\b",
+    re.IGNORECASE,
+)
 RE_DELIVERY_TIME_PATTERNS: List[Tuple[re.Pattern, str]] = [
     (
         re.compile(
-            rf"\b(?:deliver(?:ed|ing|ies|y)?\s+(?:packages?\s+|orders?\s+|items?\s+|supplies\s+|medications?\s+)?"
+            rf"\b(?:deliver(?:ed|ing|ies|y)?\s+(?:packages?\s+|orders?\s+|items?\s+|supplies\s+|medications?\s+|goods\s+)?"
             rf"(?:in|within)|(?:orders?|packages?|deliveries)\s+(?:can\s+)?arrive\s+by\s+drone\s+(?:in|within)|"
-            rf"average\s+delivery\s+time\s+of|delivery\s+times?\s+of)"
+            rf"(?:average|median|order-to-delivery)\s+(?:order-to-)?delivery\s+time\s+of|delivery\s+times?\s+of)"
             rf"(?:\s+(?:under|less\s+than|as\s+little\s+as|just|about|around|approximately))?"
             rf"\s+({NUM_PAT})\s*(minutes?|mins?|hours?|hrs?)\b",
             re.IGNORECASE,
@@ -609,20 +615,22 @@ RE_DELIVERY_TIME_PATTERNS: List[Tuple[re.Pattern, str]] = [
     ),
 ]
 
-# 5. Operating Cost (strictly operational / unit delivery cost, NOT corporate M&A, grants, or market size)
+# 5. Operating Cost (strictly drone operational / unit delivery / flight-hour / per-mile inspection cost;
+#    excludes crewed helicopter comparison figures, pilot training tuition, repair labor rates, and M&A/grants)
+COST_NUM_PAT = rf"(?:{DIGIT_NUM}(?:\s*(?:-|–|to)\s*\$?\s*{DIGIT_NUM})?|one|two|three|four|five|six|seven|eight|nine|ten)"
+RE_COST_EXC_CONTEXT = re.compile(
+    r"\b(?:training\s+sessions?|labor\s+rate|repairs?\b|on-demand\s+insurance|^between\s+\$\d+)",
+    re.IGNORECASE,
+)
 RE_OPERATING_COST_PATTERNS: List[Tuple[re.Pattern, str]] = [
     (
         re.compile(
-            rf"\b(?:operating\s+costs?\s+of(?:\s+around|\s+about|\s+under)?|operational\s+costs?\s+of|"
-            rf"cost(?:s|ing)?\s+(?:around\s+|about\s+|just\s+|only\s+)?|delivery\s+fee\s+of)"
-            rf"\s*\$\s*({NUM_PAT})\s*(per\s+(?:delivery|flight|mile|kilometer|km|hour|package|order))\b",
-            re.IGNORECASE,
-        ),
-        "high",
-    ),
-    (
-        re.compile(
-            rf"(?<![A-Za-z])\$\s*({NUM_PAT})\s*(per\s+(?:delivery|flight|mile|kilometer|km|hour|package|order)|delivery\s+fee)\b",
+            rf"\b(?:drone(?:-based)?\s+(?:inspection|delivery|operating|operational)\s+costs?(?:\s+of|\s+closer\s+to|\s+at)?|"
+            rf"operating\s+costs?\s+(?:of|at)|operational\s+costs?,?\s*\(?|"
+            rf"(?:drone\s+)?deliver(?:y|ies)\s+[^.;:\n]{{0,45}}?(?:expensive,?\s*|pay\s+|pricing\s+the\s+service\s+at\s+|fee\s+of\s+)|"
+            rf"yours\s+for\s+just)"
+            rf"(?:\s*(?:under|around|about|approximately|roughly))?"
+            rf"\s*\$\s*({COST_NUM_PAT})\s*(per\s+(?:flight\s+hour|delivery|flight|mile|kilometer|km|hour|package|order))\b",
             re.IGNORECASE,
         ),
         "high",
@@ -924,11 +932,13 @@ def normalize_numeric_metric(
         return "", ""
 
     if metric_type == "operating_cost":
-        per_match = re.search(r"per\s+(delivery|flight|mile|kilometer|km|hour|package|order)", u)
+        per_match = re.search(r"per\s+(flight\s+hour|delivery|flight|mile|kilometer|km|hour|package|order)", u)
         if per_match:
             basis = per_match.group(1)
             if basis == "kilometer":
                 basis = "km"
+            elif "flight" in basis and "hour" in basis:
+                basis = "hour"
             return round(num, 4), f"USD_per_{basis}"
         if "delivery fee" in u:
             return round(num, 4), "USD_per_delivery"
@@ -971,6 +981,13 @@ def extract_post_metrics(post_id: int, title_text: str, body_text_no_footer: str
     for sent in sentences:
         for mtype, pat_list in pattern_Registry:
             if mtype == "flight_range" and RE_RANGE_EXC_CONTEXT.search(sent):
+                continue
+            if mtype == "delivery_time" and RE_DELIVERY_EXC_CONTEXT.search(sent):
+                continue
+            if mtype == "operating_cost" and (
+                RE_COST_EXC_CONTEXT.search(sent)
+                or ("helicopter" in sent.lower() and "drone" not in sent.lower())
+            ):
                 continue
             matched_in_sentence = False
             for regex, conf in pat_list:
@@ -1061,7 +1078,7 @@ def classify_deployment_stage(
     ):
         return "pilot_or_testing"
 
-    if any(re.search(p, lead) for p in pre_commercial_cues):
+    if any(re.search(p, lead) for p in pre_commercial_cues) or re.search(r"\bpatents?\b", title_low):
         return "planned_or_concept"
 
     # 3. Explicit Commercial / Active Operational Deployment
@@ -1286,6 +1303,7 @@ def export_articles_and_metrics(
     posts_by_id: Dict[int, Tuple[Dict[str, Any], str]],
     categories_map: Dict[int, Dict[str, Any]],
     out_dir: str,
+    logger: Optional[CrawlLogger] = None,
 ) -> Tuple[int, int]:
     articles_by_id: Dict[int, Dict[str, Any]] = {}
     seen_urls: Set[str] = set()
@@ -1301,13 +1319,28 @@ def export_articles_and_metrics(
     for raw_p, collected_ts in sorted_items:
         pid = int(raw_p["id"])
         url = (raw_p.get("link") or "").strip()
-        if pid in articles_by_id or (url and url in seen_urls):
+        if pid in articles_by_id:
             continue
-        art_row, post_metrics = process_single_post(raw_p, categories_map, collected_ts)
-        articles_by_id[pid] = art_row
-        if url:
-            seen_urls.add(url)
-        all_metrics.extend(post_metrics)
+        if url and url in seen_urls:
+            if logger:
+                logger.log(
+                    "post_transform", url, pid, "DEDUP", 1, 0, 0, "duplicate_url",
+                    f"Skipped duplicate URL for post_id={pid}"
+                )
+            continue
+        try:
+            art_row, post_metrics = process_single_post(raw_p, categories_map, collected_ts)
+            articles_by_id[pid] = art_row
+            if url:
+                seen_urls.add(url)
+            all_metrics.extend(post_metrics)
+        except Exception as exc:
+            if logger:
+                logger.log(
+                    "post_transform", url or f"post_id:{pid}", pid, "PARSE_ERR", 1, 0, 0, "error",
+                    f"{type(exc).__name__}: {exc}"
+                )
+            print(f"[ERROR] Post {pid} transform failed: {exc}", file=sys.stderr, flush=True)
 
     articles_csv = os.path.join(out_dir, "dronelife_articles.csv")
     metrics_csv = os.path.join(out_dir, "dronelife_metrics.csv")
@@ -1410,8 +1443,11 @@ def run_full(
             raw_f.flush()
             done_pages.add(page)
 
-            if page % 10 == 0 or page == target_pages:
-                print(f"[PROGRESS] Page {page}/{target_pages} complete ({len(posts_by_id)} unique posts)")
+            if page % 5 == 0 or page == target_pages:
+                print(
+                    f"[PROGRESS] Page {page}/{target_pages} complete ({len(posts_by_id)} unique posts)",
+                    flush=True,
+                )
 
     # Tail check for any newly published posts during the run
     if max_pages == 0:
@@ -1428,8 +1464,8 @@ def run_full(
                         raw_f.write(json.dumps({"post": sanitized, "collected_at": ts}, ensure_ascii=False) + "\n")
                 raw_f.flush()
 
-    n_art, n_met = export_articles_and_metrics(posts_by_id, categories_map, out_dir)
-    print(f"[FULL DONE] Exported {n_art} unique articles and {n_met} extracted metrics to {out_dir}")
+    n_art, n_met = export_articles_and_metrics(posts_by_id, categories_map, out_dir, logger=client.logger)
+    print(f"[FULL DONE] Exported {n_art} unique articles and {n_met} extracted metrics to {out_dir}", flush=True)
 
 
 def reprocess_only(out_dir: str, mode: str) -> None:
