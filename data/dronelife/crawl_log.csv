@@ -1,0 +1,5 @@
+log_id,timestamp_utc,phase,endpoint_url,page,http_status,attempt,items_returned,elapsed_ms,status,message
+1,2026-12-24T05:10:53Z,categories,"https://dronelife.com/wp-json/wp/v2/categories?per_page=100&page=1&_fields=id,name,slug,parent,count,link,description",1,200,1,100,399,success,OK
+2,2026-12-24T05:10:57Z,categories,"https://dronelife.com/wp-json/wp/v2/categories?per_page=100&page=2&_fields=id,name,slug,parent,count,link,description",2,200,1,100,427,success,OK
+3,2026-12-24T05:11:00Z,categories,"https://dronelife.com/wp-json/wp/v2/categories?per_page=100&page=3&_fields=id,name,slug,parent,count,link,description",3,200,1,35,413,success,OK
+4,2026-12-24T05:11:05Z,trial_posts,"https://dronelife.com/wp-json/wp/v2/posts?per_page=100&page=1&orderby=date&order=desc&_fields=id,date_gmt,modified_gmt,slug,status,type,link,title,excerpt,content,categories,class_list",1,200,1,100,858,success,OK

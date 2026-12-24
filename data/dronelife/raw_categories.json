@@ -1,0 +1,1882 @@
+{
+  "24878": {
+    "category_id": 24878,
+    "category_name": "8K",
+    "category_slug": "8k",
+    "parent_id": 0,
+    "post_count_reported": 2,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "24923": {
+    "category_id": 24923,
+    "category_name": "Advanced Air Mobility",
+    "category_slug": "advanced-air-mobility",
+    "parent_id": 0,
+    "post_count_reported": 62,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "403": {
+    "category_id": 403,
+    "category_name": "Aerospace",
+    "category_slug": "aerospace",
+    "parent_id": 16,
+    "post_count_reported": 149,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "83": {
+    "category_id": 83,
+    "category_name": "Agriculture",
+    "category_slug": "agriculture",
+    "parent_id": 16,
+    "post_count_reported": 351,
+    "mapped_research_domain": "Agriculture & Environment"
+  },
+  "23475": {
+    "category_id": 23475,
+    "category_name": "AI",
+    "category_slug": "ai",
+    "parent_id": 0,
+    "post_count_reported": 26,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "25155": {
+    "category_id": 25155,
+    "category_name": "Air Taxi",
+    "category_slug": "air-taxi",
+    "parent_id": 0,
+    "post_count_reported": 16,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "6543": {
+    "category_id": 6543,
+    "category_name": "Airmap",
+    "category_slug": "airmap",
+    "parent_id": 0,
+    "post_count_reported": 9,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "1498": {
+    "category_id": 1498,
+    "category_name": "Amazing Footage",
+    "category_slug": "video-amazing-footage",
+    "parent_id": 70,
+    "post_count_reported": 423,
+    "mapped_research_domain": ""
+  },
+  "4287": {
+    "category_id": 4287,
+    "category_name": "Anti-drone technology",
+    "category_slug": "anti-drone-technology",
+    "parent_id": 0,
+    "post_count_reported": 284,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "16": {
+    "category_id": 16,
+    "category_name": "Applications",
+    "category_slug": "applications",
+    "parent_id": 0,
+    "post_count_reported": 1417,
+    "mapped_research_domain": ""
+  },
+  "25731": {
+    "category_id": 25731,
+    "category_name": "Arctic",
+    "category_slug": "arctic",
+    "parent_id": 0,
+    "post_count_reported": 2,
+    "mapped_research_domain": "Agriculture & Environment"
+  },
+  "25017": {
+    "category_id": 25017,
+    "category_name": "Artificial Intelligence",
+    "category_slug": "artificial-intelligence",
+    "parent_id": 0,
+    "post_count_reported": 5,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "25423": {
+    "category_id": 25423,
+    "category_name": "Asia",
+    "category_slug": "asia",
+    "parent_id": 0,
+    "post_count_reported": 8,
+    "mapped_research_domain": ""
+  },
+  "31050": {
+    "category_id": 31050,
+    "category_name": "ATC",
+    "category_slug": "atc",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "31179": {
+    "category_id": 31179,
+    "category_name": "Australia",
+    "category_slug": "australia",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": ""
+  },
+  "31180": {
+    "category_id": 31180,
+    "category_name": "Australian Drone Industry",
+    "category_slug": "australian-drone-industry",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "408": {
+    "category_id": 408,
+    "category_name": "Auto",
+    "category_slug": "auto",
+    "parent_id": 16,
+    "post_count_reported": 20,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "25081": {
+    "category_id": 25081,
+    "category_name": "Autonomous",
+    "category_slug": "autonomous",
+    "parent_id": 0,
+    "post_count_reported": 13,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "7312": {
+    "category_id": 7312,
+    "category_name": "Autonomous Cars",
+    "category_slug": "autonomous-cars",
+    "parent_id": 0,
+    "post_count_reported": 10,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "25058": {
+    "category_id": 25058,
+    "category_name": "battery technology",
+    "category_slug": "battery-technology",
+    "parent_id": 0,
+    "post_count_reported": 26,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "728": {
+    "category_id": 728,
+    "category_name": "Before You Buy",
+    "category_slug": "before-you-buy-a-drone",
+    "parent_id": 2427,
+    "post_count_reported": 161,
+    "mapped_research_domain": ""
+  },
+  "26553": {
+    "category_id": 26553,
+    "category_name": "Blue UAS",
+    "category_slug": "blue-uas",
+    "parent_id": 0,
+    "post_count_reported": 12,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "24967": {
+    "category_id": 24967,
+    "category_name": "brushless motors",
+    "category_slug": "brushless-motors",
+    "parent_id": 0,
+    "post_count_reported": 6,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "2480": {
+    "category_id": 2480,
+    "category_name": "Business and Finance",
+    "category_slug": "business-and-finance",
+    "parent_id": 0,
+    "post_count_reported": 819,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "25335": {
+    "category_id": 25335,
+    "category_name": "BVLOS",
+    "category_slug": "bvlos",
+    "parent_id": 0,
+    "post_count_reported": 31,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "24601": {
+    "category_id": 24601,
+    "category_name": "C-UAS",
+    "category_slug": "c-uas",
+    "parent_id": 0,
+    "post_count_reported": 140,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "24157": {
+    "category_id": 24157,
+    "category_name": "Cameras",
+    "category_slug": "cameras",
+    "parent_id": 0,
+    "post_count_reported": 9,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "25374": {
+    "category_id": 25374,
+    "category_name": "Canada",
+    "category_slug": "canada",
+    "parent_id": 0,
+    "post_count_reported": 11,
+    "mapped_research_domain": ""
+  },
+  "25635": {
+    "category_id": 25635,
+    "category_name": "Canadian Drone Industry",
+    "category_slug": "canadian-drone-industry",
+    "parent_id": 0,
+    "post_count_reported": 10,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "25121": {
+    "category_id": 25121,
+    "category_name": "Cargo",
+    "category_slug": "cargo",
+    "parent_id": 0,
+    "post_count_reported": 21,
+    "mapped_research_domain": "Delivery & Logistics"
+  },
+  "28541": {
+    "category_id": 28541,
+    "category_name": "Cellular Networks",
+    "category_slug": "cellular-networks",
+    "parent_id": 0,
+    "post_count_reported": 3,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "7314": {
+    "category_id": 7314,
+    "category_name": "CES Honda",
+    "category_slug": "ces-honda",
+    "parent_id": 0,
+    "post_count_reported": 0,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "404": {
+    "category_id": 404,
+    "category_name": "Chemical",
+    "category_slug": "chemical",
+    "parent_id": 16,
+    "post_count_reported": 33,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "3079": {
+    "category_id": 3079,
+    "category_name": "Colin Snow",
+    "category_slug": "insights-into-the-drone-industrys-companies-people-and-products",
+    "parent_id": 0,
+    "post_count_reported": 33,
+    "mapped_research_domain": ""
+  },
+  "2339": {
+    "category_id": 2339,
+    "category_name": "Commentary",
+    "category_slug": "commentary",
+    "parent_id": 0,
+    "post_count_reported": 121,
+    "mapped_research_domain": ""
+  },
+  "25324": {
+    "category_id": 25324,
+    "category_name": "communications",
+    "category_slug": "communications",
+    "parent_id": 0,
+    "post_count_reported": 4,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "25223": {
+    "category_id": 25223,
+    "category_name": "congress",
+    "category_slug": "congress",
+    "parent_id": 0,
+    "post_count_reported": 4,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "25795": {
+    "category_id": 25795,
+    "category_name": "connectivity",
+    "category_slug": "connectivity",
+    "parent_id": 0,
+    "post_count_reported": 4,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "6515": {
+    "category_id": 6515,
+    "category_name": "Conservation",
+    "category_slug": "conservation",
+    "parent_id": 0,
+    "post_count_reported": 33,
+    "mapped_research_domain": "Agriculture & Environment"
+  },
+  "2944": {
+    "category_id": 2944,
+    "category_name": "Construction",
+    "category_slug": "construction",
+    "parent_id": 16,
+    "post_count_reported": 143,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "7474": {
+    "category_id": 7474,
+    "category_name": "Coronavirus",
+    "category_slug": "coronavirus",
+    "parent_id": 0,
+    "post_count_reported": 39,
+    "mapped_research_domain": "Healthcare & Medical"
+  },
+  "29252": {
+    "category_id": 29252,
+    "category_name": "Corporate News",
+    "category_slug": "corporate-news",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "4892": {
+    "category_id": 4892,
+    "category_name": "Data analytics",
+    "category_slug": "data-analytics",
+    "parent_id": 2426,
+    "post_count_reported": 41,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "14282": {
+    "category_id": 14282,
+    "category_name": "Dawn of Drones",
+    "category_slug": "dawn-of-drones",
+    "parent_id": 0,
+    "post_count_reported": 72,
+    "mapped_research_domain": ""
+  },
+  "25428": {
+    "category_id": 25428,
+    "category_name": "DCMA",
+    "category_slug": "dcma",
+    "parent_id": 0,
+    "post_count_reported": 4,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "409": {
+    "category_id": 409,
+    "category_name": "Defense",
+    "category_slug": "defense",
+    "parent_id": 16,
+    "post_count_reported": 468,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "25016": {
+    "category_id": 25016,
+    "category_name": "defense",
+    "category_slug": "defense-2",
+    "parent_id": 0,
+    "post_count_reported": 130,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "20": {
+    "category_id": 20,
+    "category_name": "Delivery",
+    "category_slug": "delivery",
+    "parent_id": 16,
+    "post_count_reported": 505,
+    "mapped_research_domain": "Delivery & Logistics"
+  },
+  "25262": {
+    "category_id": 25262,
+    "category_name": "Delivery",
+    "category_slug": "delivery-2",
+    "parent_id": 0,
+    "post_count_reported": 72,
+    "mapped_research_domain": "Delivery & Logistics"
+  },
+  "28012": {
+    "category_id": 28012,
+    "category_name": "DFR",
+    "category_slug": "dfr",
+    "parent_id": 0,
+    "post_count_reported": 13,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "26923": {
+    "category_id": 26923,
+    "category_name": "DHS",
+    "category_slug": "dhs",
+    "parent_id": 0,
+    "post_count_reported": 3,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "23855": {
+    "category_id": 23855,
+    "category_name": "Digital Twins",
+    "category_slug": "digital-twins",
+    "parent_id": 0,
+    "post_count_reported": 6,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "25565": {
+    "category_id": 25565,
+    "category_name": "Disaster Response",
+    "category_slug": "disaster-response",
+    "parent_id": 0,
+    "post_count_reported": 18,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "27574": {
+    "category_id": 27574,
+    "category_name": "dispatch",
+    "category_slug": "dispatch",
+    "parent_id": 0,
+    "post_count_reported": 3,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "7007": {
+    "category_id": 7007,
+    "category_name": "DJI",
+    "category_slug": "dji",
+    "parent_id": 0,
+    "post_count_reported": 210,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "2787": {
+    "category_id": 2787,
+    "category_name": "DL Exclusive",
+    "category_slug": "dronelife-exclusive",
+    "parent_id": 0,
+    "post_count_reported": 771,
+    "mapped_research_domain": ""
+  },
+  "24980": {
+    "category_id": 24980,
+    "category_name": "drone contests",
+    "category_slug": "drone-contests",
+    "parent_id": 0,
+    "post_count_reported": 2,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "26232": {
+    "category_id": 26232,
+    "category_name": "drone fleets",
+    "category_slug": "drone-fleets",
+    "parent_id": 0,
+    "post_count_reported": 5,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "25622": {
+    "category_id": 25622,
+    "category_name": "Drone Manufacturing",
+    "category_slug": "drone-manufacturing",
+    "parent_id": 0,
+    "post_count_reported": 95,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "1543": {
+    "category_id": 1543,
+    "category_name": "Drone News",
+    "category_slug": "drone-news",
+    "parent_id": 0,
+    "post_count_reported": 4531,
+    "mapped_research_domain": ""
+  },
+  "3968": {
+    "category_id": 3968,
+    "category_name": "Drone News Feeds",
+    "category_slug": "drone-news-feeds",
+    "parent_id": 0,
+    "post_count_reported": 6640,
+    "mapped_research_domain": ""
+  },
+  "24969": {
+    "category_id": 24969,
+    "category_name": "drone parts",
+    "category_slug": "drone-parts",
+    "parent_id": 0,
+    "post_count_reported": 16,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "2902": {
+    "category_id": 2902,
+    "category_name": "Drone Racing",
+    "category_slug": "drone-racing",
+    "parent_id": 0,
+    "post_count_reported": 89,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "26447": {
+    "category_id": 26447,
+    "category_name": "drone security",
+    "category_slug": "drone-security",
+    "parent_id": 0,
+    "post_count_reported": 20,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "23842": {
+    "category_id": 23842,
+    "category_name": "Drone Shows",
+    "category_slug": "drone-shows",
+    "parent_id": 16,
+    "post_count_reported": 6,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "24749": {
+    "category_id": 24749,
+    "category_name": "Drone Shows",
+    "category_slug": "drone-shows-2",
+    "parent_id": 0,
+    "post_count_reported": 6,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "24108": {
+    "category_id": 24108,
+    "category_name": "Drone Swarms",
+    "category_slug": "drone-swarms",
+    "parent_id": 0,
+    "post_count_reported": 11,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "24968": {
+    "category_id": 24968,
+    "category_name": "drone technology",
+    "category_slug": "drone-technology",
+    "parent_id": 0,
+    "post_count_reported": 40,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "3206": {
+    "category_id": 3206,
+    "category_name": "Droneii",
+    "category_slug": "droneii",
+    "parent_id": 0,
+    "post_count_reported": 32,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "399": {
+    "category_id": 399,
+    "category_name": "Drones in the News",
+    "category_slug": "drones-in-the-news",
+    "parent_id": 0,
+    "post_count_reported": 2520,
+    "mapped_research_domain": ""
+  },
+  "14906": {
+    "category_id": 14906,
+    "category_name": "Dual Use",
+    "category_slug": "dual-use",
+    "parent_id": 0,
+    "post_count_reported": 414,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "27671": {
+    "category_id": 27671,
+    "category_name": "Ecology",
+    "category_slug": "ecology",
+    "parent_id": 0,
+    "post_count_reported": 2,
+    "mapped_research_domain": "Agriculture & Environment"
+  },
+  "424": {
+    "category_id": 424,
+    "category_name": "Education",
+    "category_slug": "education",
+    "parent_id": 16,
+    "post_count_reported": 216,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "24979": {
+    "category_id": 24979,
+    "category_name": "education",
+    "category_slug": "education-2",
+    "parent_id": 0,
+    "post_count_reported": 4,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "25695": {
+    "category_id": 25695,
+    "category_name": "emergency response",
+    "category_slug": "emergency-response",
+    "parent_id": 0,
+    "post_count_reported": 23,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "27490": {
+    "category_id": 27490,
+    "category_name": "Energ",
+    "category_slug": "energ",
+    "parent_id": 0,
+    "post_count_reported": 0,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "27491": {
+    "category_id": 27491,
+    "category_name": "Energy",
+    "category_slug": "energy",
+    "parent_id": 0,
+    "post_count_reported": 8,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "2": {
+    "category_id": 2,
+    "category_name": "Entertainment",
+    "category_slug": "entertainment",
+    "parent_id": 16,
+    "post_count_reported": 290,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "2427": {
+    "category_id": 2427,
+    "category_name": "Enthusiasts",
+    "category_slug": "enthusiasts",
+    "parent_id": 0,
+    "post_count_reported": 892,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "27670": {
+    "category_id": 27670,
+    "category_name": "Environmental Research",
+    "category_slug": "environmental-research",
+    "parent_id": 0,
+    "post_count_reported": 5,
+    "mapped_research_domain": "Agriculture & Environment"
+  },
+  "31181": {
+    "category_id": 31181,
+    "category_name": "Environmental Science",
+    "category_slug": "environmental-science",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Agriculture & Environment"
+  },
+  "25618": {
+    "category_id": 25618,
+    "category_name": "Europe Drone Industry",
+    "category_slug": "europe-drone-industry",
+    "parent_id": 0,
+    "post_count_reported": 38,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "25617": {
+    "category_id": 25617,
+    "category_name": "European Union",
+    "category_slug": "european-union",
+    "parent_id": 0,
+    "post_count_reported": 27,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "25528": {
+    "category_id": 25528,
+    "category_name": "eVTOL",
+    "category_slug": "evtol",
+    "parent_id": 0,
+    "post_count_reported": 11,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "27901": {
+    "category_id": 27901,
+    "category_name": "Expos and Drone Shows",
+    "category_slug": "expos-and-drone-shows",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "25317": {
+    "category_id": 25317,
+    "category_name": "FAA",
+    "category_slug": "faa",
+    "parent_id": 0,
+    "post_count_reported": 52,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "25805": {
+    "category_id": 25805,
+    "category_name": "Farming Drones",
+    "category_slug": "farming-drones",
+    "parent_id": 0,
+    "post_count_reported": 5,
+    "mapped_research_domain": "Agriculture & Environment"
+  },
+  "4267": {
+    "category_id": 4267,
+    "category_name": "Feature 1",
+    "category_slug": "feature-1",
+    "parent_id": 0,
+    "post_count_reported": 279,
+    "mapped_research_domain": ""
+  },
+  "270": {
+    "category_id": 270,
+    "category_name": "Featured",
+    "category_slug": "featured",
+    "parent_id": 0,
+    "post_count_reported": 1339,
+    "mapped_research_domain": ""
+  },
+  "2414": {
+    "category_id": 2414,
+    "category_name": "Featured - Agriculture",
+    "category_slug": "featured-agriculture",
+    "parent_id": 0,
+    "post_count_reported": 72,
+    "mapped_research_domain": "Agriculture & Environment"
+  },
+  "2499": {
+    "category_id": 2499,
+    "category_name": "Featured - Business",
+    "category_slug": "featured-business",
+    "parent_id": 0,
+    "post_count_reported": 67,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "2415": {
+    "category_id": 2415,
+    "category_name": "Featured - Enthusiasts",
+    "category_slug": "featured-enthusiasts",
+    "parent_id": 0,
+    "post_count_reported": 83,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "2416": {
+    "category_id": 2416,
+    "category_name": "Featured - FAA and Regulations",
+    "category_slug": "featured-faa-and-regulations",
+    "parent_id": 0,
+    "post_count_reported": 252,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "2417": {
+    "category_id": 2417,
+    "category_name": "Featured - HomePage",
+    "category_slug": "featured-homepage",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": ""
+  },
+  "2498": {
+    "category_id": 2498,
+    "category_name": "Featured - Mining",
+    "category_slug": "featured-mining",
+    "parent_id": 0,
+    "post_count_reported": 14,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "2418": {
+    "category_id": 2418,
+    "category_name": "Featured - Products",
+    "category_slug": "featured-products",
+    "parent_id": 0,
+    "post_count_reported": 65,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "2419": {
+    "category_id": 2419,
+    "category_name": "Featured - Real Estate",
+    "category_slug": "featured-real-estate",
+    "parent_id": 0,
+    "post_count_reported": 6,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "2500": {
+    "category_id": 2500,
+    "category_name": "Featured - Surveying",
+    "category_slug": "featured-surveying",
+    "parent_id": 0,
+    "post_count_reported": 77,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "2430": {
+    "category_id": 2430,
+    "category_name": "Featured – Safety and Security",
+    "category_slug": "featured-safety-and-security",
+    "parent_id": 0,
+    "post_count_reported": 317,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "25406": {
+    "category_id": 25406,
+    "category_name": "film drones",
+    "category_slug": "film-drones",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "6430": {
+    "category_id": 6430,
+    "category_name": "Fire",
+    "category_slug": "fire",
+    "parent_id": 0,
+    "post_count_reported": 57,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "2421": {
+    "category_id": 2421,
+    "category_name": "Fire and Police",
+    "category_slug": "fire-and-police",
+    "parent_id": 0,
+    "post_count_reported": 507,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "1436": {
+    "category_id": 1436,
+    "category_name": "Firefighter",
+    "category_slug": "firefighter",
+    "parent_id": 2421,
+    "post_count_reported": 155,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "26599": {
+    "category_id": 26599,
+    "category_name": "First Responder",
+    "category_slug": "first-responder",
+    "parent_id": 0,
+    "post_count_reported": 11,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "4180": {
+    "category_id": 4180,
+    "category_name": "Fixed wing",
+    "category_slug": "fixed-wing",
+    "parent_id": 0,
+    "post_count_reported": 56,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "25399": {
+    "category_id": 25399,
+    "category_name": "fleet management",
+    "category_slug": "fleet-management",
+    "parent_id": 0,
+    "post_count_reported": 3,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "25458": {
+    "category_id": 25458,
+    "category_name": "FPV",
+    "category_slug": "fpv",
+    "parent_id": 0,
+    "post_count_reported": 2,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "24183": {
+    "category_id": 24183,
+    "category_name": "GNSS Antennas",
+    "category_slug": "gnss-antennas",
+    "parent_id": 0,
+    "post_count_reported": 3,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "24184": {
+    "category_id": 24184,
+    "category_name": "GNSS Technology",
+    "category_slug": "gnss-technology",
+    "parent_id": 0,
+    "post_count_reported": 5,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "25188": {
+    "category_id": 25188,
+    "category_name": "Guest Posts",
+    "category_slug": "guest-posts",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": ""
+  },
+  "405": {
+    "category_id": 405,
+    "category_name": "Healthcare",
+    "category_slug": "healthcare",
+    "parent_id": 16,
+    "post_count_reported": 78,
+    "mapped_research_domain": "Healthcare & Medical"
+  },
+  "24271": {
+    "category_id": 24271,
+    "category_name": "Heavy Lift",
+    "category_slug": "heavy-lift",
+    "parent_id": 0,
+    "post_count_reported": 18,
+    "mapped_research_domain": "Delivery & Logistics"
+  },
+  "1499": {
+    "category_id": 1499,
+    "category_name": "Helpful Hints",
+    "category_slug": "video-helpful-hints",
+    "parent_id": 70,
+    "post_count_reported": 50,
+    "mapped_research_domain": ""
+  },
+  "2475": {
+    "category_id": 2475,
+    "category_name": "Highlighted",
+    "category_slug": "highlighted",
+    "parent_id": 0,
+    "post_count_reported": 10,
+    "mapped_research_domain": ""
+  },
+  "7315": {
+    "category_id": 7315,
+    "category_name": "Honda concept car",
+    "category_slug": "honda-concept-car",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "7313": {
+    "category_id": 7313,
+    "category_name": "Honda self driving car",
+    "category_slug": "honda-self-driving-car",
+    "parent_id": 0,
+    "post_count_reported": 0,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "26812": {
+    "category_id": 26812,
+    "category_name": "hunting",
+    "category_slug": "hunting",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "25295": {
+    "category_id": 25295,
+    "category_name": "Hybrid",
+    "category_slug": "hybrid",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "28205": {
+    "category_id": 28205,
+    "category_name": "Hybrid Powertrains",
+    "category_slug": "hybrid-powertrains",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "4114": {
+    "category_id": 4114,
+    "category_name": "Imaging",
+    "category_slug": "imaging",
+    "parent_id": 0,
+    "post_count_reported": 53,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "23554": {
+    "category_id": 23554,
+    "category_name": "India Drone Industry",
+    "category_slug": "india-drone-industry",
+    "parent_id": 0,
+    "post_count_reported": 10,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "23553": {
+    "category_id": 23553,
+    "category_name": "India Drone News",
+    "category_slug": "india-drone-news",
+    "parent_id": 0,
+    "post_count_reported": 10,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "28229": {
+    "category_id": 28229,
+    "category_name": "Indian Drone Technology",
+    "category_slug": "indian-drone-technology",
+    "parent_id": 0,
+    "post_count_reported": 3,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "34": {
+    "category_id": 34,
+    "category_name": "Industries",
+    "category_slug": "industries",
+    "parent_id": 0,
+    "post_count_reported": 163,
+    "mapped_research_domain": ""
+  },
+  "24891": {
+    "category_id": 24891,
+    "category_name": "infrastructure",
+    "category_slug": "infrastructure",
+    "parent_id": 0,
+    "post_count_reported": 21,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "2412": {
+    "category_id": 2412,
+    "category_name": "Inspection",
+    "category_slug": "inspection",
+    "parent_id": 0,
+    "post_count_reported": 224,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "23645": {
+    "category_id": 23645,
+    "category_name": "Inspection",
+    "category_slug": "inspection-applications",
+    "parent_id": 16,
+    "post_count_reported": 38,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "36": {
+    "category_id": 36,
+    "category_name": "Insurance",
+    "category_slug": "insurance",
+    "parent_id": 16,
+    "post_count_reported": 71,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "23599": {
+    "category_id": 23599,
+    "category_name": "Japan Drone Industry",
+    "category_slug": "japan-drone-industry",
+    "parent_id": 0,
+    "post_count_reported": 23,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "23600": {
+    "category_id": 23600,
+    "category_name": "Japan Drone News",
+    "category_slug": "japan-drone-news",
+    "parent_id": 0,
+    "post_count_reported": 23,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "3869": {
+    "category_id": 3869,
+    "category_name": "Jonathan Evans",
+    "category_slug": "jonathan-evans",
+    "parent_id": 0,
+    "post_count_reported": 3,
+    "mapped_research_domain": ""
+  },
+  "729": {
+    "category_id": 729,
+    "category_name": "Journalism",
+    "category_slug": "journalism",
+    "parent_id": 16,
+    "post_count_reported": 43,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "25159": {
+    "category_id": 25159,
+    "category_name": "JUIDA",
+    "category_slug": "juida",
+    "parent_id": 0,
+    "post_count_reported": 8,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "25366": {
+    "category_id": 25366,
+    "category_name": "Korea Drone Industry",
+    "category_slug": "korea-drone-industry",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "29866": {
+    "category_id": 29866,
+    "category_name": "Launch Technology",
+    "category_slug": "launch-technology",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "29865": {
+    "category_id": 29865,
+    "category_name": "Launching",
+    "category_slug": "launching",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "39": {
+    "category_id": 39,
+    "category_name": "Law Enforcement",
+    "category_slug": "law-enforcement",
+    "parent_id": 2421,
+    "post_count_reported": 334,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "401": {
+    "category_id": 401,
+    "category_name": "Legal",
+    "category_slug": "legal",
+    "parent_id": 0,
+    "post_count_reported": 836,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "24197": {
+    "category_id": 24197,
+    "category_name": "LiDAR",
+    "category_slug": "lidar",
+    "parent_id": 0,
+    "post_count_reported": 10,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "23474": {
+    "category_id": 23474,
+    "category_name": "Logistics",
+    "category_slug": "logistics",
+    "parent_id": 16,
+    "post_count_reported": 35,
+    "mapped_research_domain": "Delivery & Logistics"
+  },
+  "25297": {
+    "category_id": 25297,
+    "category_name": "Long Range",
+    "category_slug": "long-range",
+    "parent_id": 0,
+    "post_count_reported": 11,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "23644": {
+    "category_id": 23644,
+    "category_name": "Mapping",
+    "category_slug": "mapping",
+    "parent_id": 16,
+    "post_count_reported": 61,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "25742": {
+    "category_id": 25742,
+    "category_name": "Mapping Technology",
+    "category_slug": "mapping-technology",
+    "parent_id": 0,
+    "post_count_reported": 19,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "406": {
+    "category_id": 406,
+    "category_name": "Media",
+    "category_slug": "media",
+    "parent_id": 16,
+    "post_count_reported": 131,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "25261": {
+    "category_id": 25261,
+    "category_name": "Medical",
+    "category_slug": "medical",
+    "parent_id": 16,
+    "post_count_reported": 12,
+    "mapped_research_domain": "Healthcare & Medical"
+  },
+  "25422": {
+    "category_id": 25422,
+    "category_name": "Medical Delivery",
+    "category_slug": "medical-delivery",
+    "parent_id": 0,
+    "post_count_reported": 14,
+    "mapped_research_domain": "Delivery & Logistics"
+  },
+  "402": {
+    "category_id": 402,
+    "category_name": "Meet the Players",
+    "category_slug": "meet-the-players",
+    "parent_id": 0,
+    "post_count_reported": 53,
+    "mapped_research_domain": ""
+  },
+  "3205": {
+    "category_id": 3205,
+    "category_name": "Mike Winn",
+    "category_slug": "guest-contribution-from-mike-winn-ceo-dronedeploy",
+    "parent_id": 0,
+    "post_count_reported": 7,
+    "mapped_research_domain": ""
+  },
+  "25042": {
+    "category_id": 25042,
+    "category_name": "Military",
+    "category_slug": "military",
+    "parent_id": 0,
+    "post_count_reported": 56,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "6238": {
+    "category_id": 6238,
+    "category_name": "Mining",
+    "category_slug": "mining",
+    "parent_id": 0,
+    "post_count_reported": 18,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "2945": {
+    "category_id": 2945,
+    "category_name": "Mining and Aggregates",
+    "category_slug": "mining-and-aggregates",
+    "parent_id": 16,
+    "post_count_reported": 104,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "2458": {
+    "category_id": 2458,
+    "category_name": "Mining and Construction",
+    "category_slug": "mining-and-construction",
+    "parent_id": 0,
+    "post_count_reported": 21,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "4136": {
+    "category_id": 4136,
+    "category_name": "Multi-rotor",
+    "category_slug": "multi-rotor",
+    "parent_id": 0,
+    "post_count_reported": 30,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "23590": {
+    "category_id": 23590,
+    "category_name": "NDAA Compliant",
+    "category_slug": "ndaa-compliant",
+    "parent_id": 0,
+    "post_count_reported": 31,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "4838": {
+    "category_id": 4838,
+    "category_name": "Netcapital",
+    "category_slug": "netcapital",
+    "parent_id": 0,
+    "post_count_reported": 4,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "24762": {
+    "category_id": 24762,
+    "category_name": "Networking",
+    "category_slug": "networking",
+    "parent_id": 0,
+    "post_count_reported": 5,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "400": {
+    "category_id": 400,
+    "category_name": "News",
+    "category_slug": "recent-posts",
+    "parent_id": 0,
+    "post_count_reported": 10739,
+    "mapped_research_domain": ""
+  },
+  "1500": {
+    "category_id": 1500,
+    "category_name": "News Reports",
+    "category_slug": "video-news-reports",
+    "parent_id": 70,
+    "post_count_reported": 148,
+    "mapped_research_domain": ""
+  },
+  "24897": {
+    "category_id": 24897,
+    "category_name": "ocean",
+    "category_slug": "ocean",
+    "parent_id": 0,
+    "post_count_reported": 8,
+    "mapped_research_domain": "Agriculture & Environment"
+  },
+  "25129": {
+    "category_id": 25129,
+    "category_name": "Oceans",
+    "category_slug": "oceans",
+    "parent_id": 0,
+    "post_count_reported": 6,
+    "mapped_research_domain": "Agriculture & Environment"
+  },
+  "31182": {
+    "category_id": 31182,
+    "category_name": "Outdoors",
+    "category_slug": "outdoors",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "25080": {
+    "category_id": 25080,
+    "category_name": "Passenger",
+    "category_slug": "passenger",
+    "parent_id": 0,
+    "post_count_reported": 4,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "410": {
+    "category_id": 410,
+    "category_name": "Pharmaceutical",
+    "category_slug": "pharmaceutical",
+    "parent_id": 16,
+    "post_count_reported": 15,
+    "mapped_research_domain": "Healthcare & Medical"
+  },
+  "27811": {
+    "category_id": 27811,
+    "category_name": "photogrammetry",
+    "category_slug": "photogrammetry",
+    "parent_id": 0,
+    "post_count_reported": 3,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "24877": {
+    "category_id": 24877,
+    "category_name": "Photography",
+    "category_slug": "photography",
+    "parent_id": 16,
+    "post_count_reported": 2,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "6718": {
+    "category_id": 6718,
+    "category_name": "Podcast",
+    "category_slug": "podcast",
+    "parent_id": 0,
+    "post_count_reported": 180,
+    "mapped_research_domain": ""
+  },
+  "28230": {
+    "category_id": 28230,
+    "category_name": "Police",
+    "category_slug": "police",
+    "parent_id": 0,
+    "post_count_reported": 10,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "25318": {
+    "category_id": 25318,
+    "category_name": "Policy",
+    "category_slug": "policy",
+    "parent_id": 0,
+    "post_count_reported": 24,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "25128": {
+    "category_id": 25128,
+    "category_name": "Ports",
+    "category_slug": "ports",
+    "parent_id": 0,
+    "post_count_reported": 5,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "26218": {
+    "category_id": 26218,
+    "category_name": "POV Drones",
+    "category_slug": "pov-drones",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "2426": {
+    "category_id": 2426,
+    "category_name": "Products",
+    "category_slug": "droneproducts",
+    "parent_id": 0,
+    "post_count_reported": 862,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "25296": {
+    "category_id": 25296,
+    "category_name": "Propulsion Systems",
+    "category_slug": "propulsion-systems",
+    "parent_id": 0,
+    "post_count_reported": 4,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "23709": {
+    "category_id": 23709,
+    "category_name": "Public Safety",
+    "category_slug": "public-safety",
+    "parent_id": 16,
+    "post_count_reported": 71,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "25543": {
+    "category_id": 25543,
+    "category_name": "Public Safety",
+    "category_slug": "public-safety-2",
+    "parent_id": 0,
+    "post_count_reported": 45,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "27005": {
+    "category_id": 27005,
+    "category_name": "radar",
+    "category_slug": "radar",
+    "parent_id": 0,
+    "post_count_reported": 2,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "1350": {
+    "category_id": 1350,
+    "category_name": "Ready to Fly",
+    "category_slug": "ready-to-fly",
+    "parent_id": 2427,
+    "post_count_reported": 27,
+    "mapped_research_domain": ""
+  },
+  "407": {
+    "category_id": 407,
+    "category_name": "Real Estate",
+    "category_slug": "real-estate",
+    "parent_id": 16,
+    "post_count_reported": 75,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "25066": {
+    "category_id": 25066,
+    "category_name": "Recreation",
+    "category_slug": "recreation",
+    "parent_id": 16,
+    "post_count_reported": 6,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "26196": {
+    "category_id": 26196,
+    "category_name": "Regulation",
+    "category_slug": "regulation",
+    "parent_id": 0,
+    "post_count_reported": 15,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "29184": {
+    "category_id": 29184,
+    "category_name": "Remote ID",
+    "category_slug": "remote-id",
+    "parent_id": 0,
+    "post_count_reported": 2,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "24981": {
+    "category_id": 24981,
+    "category_name": "Rescue",
+    "category_slug": "rescue",
+    "parent_id": 0,
+    "post_count_reported": 5,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "25217": {
+    "category_id": 25217,
+    "category_name": "Research",
+    "category_slug": "research",
+    "parent_id": 0,
+    "post_count_reported": 22,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "27362": {
+    "category_id": 27362,
+    "category_name": "robots",
+    "category_slug": "robots",
+    "parent_id": 0,
+    "post_count_reported": 2,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "6236": {
+    "category_id": 6236,
+    "category_name": "safety and security",
+    "category_slug": "safety-and-security",
+    "parent_id": 0,
+    "post_count_reported": 114,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "25796": {
+    "category_id": 25796,
+    "category_name": "satellite technology",
+    "category_slug": "satellite-technology",
+    "parent_id": 0,
+    "post_count_reported": 3,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "28481": {
+    "category_id": 28481,
+    "category_name": "scanning",
+    "category_slug": "scanning",
+    "parent_id": 0,
+    "post_count_reported": 3,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "24896": {
+    "category_id": 24896,
+    "category_name": "seadrones",
+    "category_slug": "seadrones",
+    "parent_id": 0,
+    "post_count_reported": 11,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "415": {
+    "category_id": 415,
+    "category_name": "Search and Rescue",
+    "category_slug": "search-and-rescue",
+    "parent_id": 2421,
+    "post_count_reported": 180,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "6544": {
+    "category_id": 6544,
+    "category_name": "Sebastian Barbiarz",
+    "category_slug": "sebastian-barbiarz",
+    "parent_id": 0,
+    "post_count_reported": 0,
+    "mapped_research_domain": ""
+  },
+  "25278": {
+    "category_id": 25278,
+    "category_name": "Security",
+    "category_slug": "security",
+    "parent_id": 0,
+    "post_count_reported": 24,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "2420": {
+    "category_id": 2420,
+    "category_name": "Selected - Agriculture",
+    "category_slug": "selected-agriculture",
+    "parent_id": 0,
+    "post_count_reported": 36,
+    "mapped_research_domain": "Agriculture & Environment"
+  },
+  "2422": {
+    "category_id": 2422,
+    "category_name": "Selected - Enthusiasts",
+    "category_slug": "selected-enthusiasts",
+    "parent_id": 0,
+    "post_count_reported": 22,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "2423": {
+    "category_id": 2423,
+    "category_name": "Selected - FAA and Regulations",
+    "category_slug": "selected-faa-and-regulations",
+    "parent_id": 0,
+    "post_count_reported": 151,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "2424": {
+    "category_id": 2424,
+    "category_name": "Selected - Products",
+    "category_slug": "selected-products",
+    "parent_id": 0,
+    "post_count_reported": 50,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "2425": {
+    "category_id": 2425,
+    "category_name": "Selected - Real Estate",
+    "category_slug": "selected-real-estate",
+    "parent_id": 0,
+    "post_count_reported": 7,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "2429": {
+    "category_id": 2429,
+    "category_name": "Selected – Safety and Security",
+    "category_slug": "selected-safety-and-security",
+    "parent_id": 0,
+    "post_count_reported": 211,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "4268": {
+    "category_id": 4268,
+    "category_name": "Sensors",
+    "category_slug": "sensors",
+    "parent_id": 2426,
+    "post_count_reported": 99,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "24993": {
+    "category_id": 24993,
+    "category_name": "sensors",
+    "category_slug": "sensors-2",
+    "parent_id": 0,
+    "post_count_reported": 6,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "1863": {
+    "category_id": 1863,
+    "category_name": "services",
+    "category_slug": "services",
+    "parent_id": 0,
+    "post_count_reported": 15,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "7282": {
+    "category_id": 7282,
+    "category_name": "Smart Cities",
+    "category_slug": "smart-cities",
+    "parent_id": 0,
+    "post_count_reported": 23,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "27387": {
+    "category_id": 27387,
+    "category_name": "Software",
+    "category_slug": "software",
+    "parent_id": 0,
+    "post_count_reported": 3,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "2461": {
+    "category_id": 2461,
+    "category_name": "Sponsored Content",
+    "category_slug": "sponsored-content",
+    "parent_id": 0,
+    "post_count_reported": 102,
+    "mapped_research_domain": ""
+  },
+  "25970": {
+    "category_id": 25970,
+    "category_name": "Sprayer Drones",
+    "category_slug": "sprayer-drones",
+    "parent_id": 0,
+    "post_count_reported": 8,
+    "mapped_research_domain": "Agriculture & Environment"
+  },
+  "26195": {
+    "category_id": 26195,
+    "category_name": "State Government",
+    "category_slug": "state-government",
+    "parent_id": 0,
+    "post_count_reported": 6,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "26194": {
+    "category_id": 26194,
+    "category_name": "State Legislation",
+    "category_slug": "state-legislation",
+    "parent_id": 0,
+    "post_count_reported": 6,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "25336": {
+    "category_id": 25336,
+    "category_name": "State Policy",
+    "category_slug": "state-policy",
+    "parent_id": 0,
+    "post_count_reported": 10,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "25199": {
+    "category_id": 25199,
+    "category_name": "Supply Chains",
+    "category_slug": "supply-chains",
+    "parent_id": 0,
+    "post_count_reported": 15,
+    "mapped_research_domain": "Delivery & Logistics"
+  },
+  "8568": {
+    "category_id": 8568,
+    "category_name": "Survey",
+    "category_slug": "survey",
+    "parent_id": 0,
+    "post_count_reported": 22,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "2459": {
+    "category_id": 2459,
+    "category_name": "Surveying",
+    "category_slug": "surveying",
+    "parent_id": 0,
+    "post_count_reported": 68,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "4115": {
+    "category_id": 4115,
+    "category_name": "TeAX",
+    "category_slug": "teax",
+    "parent_id": 0,
+    "post_count_reported": 0,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "266": {
+    "category_id": 266,
+    "category_name": "Technology",
+    "category_slug": "technology",
+    "parent_id": 2426,
+    "post_count_reported": 772,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "411": {
+    "category_id": 411,
+    "category_name": "Telecommunications",
+    "category_slug": "telecommuniocations",
+    "parent_id": 16,
+    "post_count_reported": 42,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "25316": {
+    "category_id": 25316,
+    "category_name": "Testing",
+    "category_slug": "testing",
+    "parent_id": 0,
+    "post_count_reported": 4,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "26582": {
+    "category_id": 26582,
+    "category_name": "Tethered Drone",
+    "category_slug": "tethered-drone",
+    "parent_id": 0,
+    "post_count_reported": 2,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "4116": {
+    "category_id": 4116,
+    "category_name": "Thermal imaging",
+    "category_slug": "thermal-imaging",
+    "parent_id": 0,
+    "post_count_reported": 30,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "2950": {
+    "category_id": 2950,
+    "category_name": "Top 5",
+    "category_slug": "top-5",
+    "parent_id": 0,
+    "post_count_reported": 29,
+    "mapped_research_domain": ""
+  },
+  "1862": {
+    "category_id": 1862,
+    "category_name": "training",
+    "category_slug": "training",
+    "parent_id": 0,
+    "post_count_reported": 20,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  },
+  "4884": {
+    "category_id": 4884,
+    "category_name": "Transportation",
+    "category_slug": "transportation",
+    "parent_id": 34,
+    "post_count_reported": 24,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "25531": {
+    "category_id": 25531,
+    "category_name": "UK Drone Industry",
+    "category_slug": "uk-drone-industry",
+    "parent_id": 0,
+    "post_count_reported": 18,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "25340": {
+    "category_id": 25340,
+    "category_name": "UK Drone Space",
+    "category_slug": "uk-drone-space",
+    "parent_id": 0,
+    "post_count_reported": 16,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "27076": {
+    "category_id": 27076,
+    "category_name": "Ukraine Drones",
+    "category_slug": "ukraine-drones",
+    "parent_id": 0,
+    "post_count_reported": 6,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "1": {
+    "category_id": 1,
+    "category_name": "Uncategorized",
+    "category_slug": "uncategorized",
+    "parent_id": 0,
+    "post_count_reported": 301,
+    "mapped_research_domain": ""
+  },
+  "27943": {
+    "category_id": 27943,
+    "category_name": "underwater drones",
+    "category_slug": "underwater-drones",
+    "parent_id": 0,
+    "post_count_reported": 1,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "7281": {
+    "category_id": 7281,
+    "category_name": "Urban Air Mobility",
+    "category_slug": "urban-air-mobility",
+    "parent_id": 0,
+    "post_count_reported": 173,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "24603": {
+    "category_id": 24603,
+    "category_name": "US Government",
+    "category_slug": "us-government",
+    "parent_id": 0,
+    "post_count_reported": 129,
+    "mapped_research_domain": "Defense, Security & Dual-Use"
+  },
+  "27492": {
+    "category_id": 27492,
+    "category_name": "utilities",
+    "category_slug": "utilities",
+    "parent_id": 0,
+    "post_count_reported": 3,
+    "mapped_research_domain": "Surveying, Mapping & Infrastructure Inspection"
+  },
+  "4229": {
+    "category_id": 4229,
+    "category_name": "UTM",
+    "category_slug": "utm",
+    "parent_id": 0,
+    "post_count_reported": 139,
+    "mapped_research_domain": "Traffic & Airspace Management (UTM/AAM)"
+  },
+  "70": {
+    "category_id": 70,
+    "category_name": "Video",
+    "category_slug": "video",
+    "parent_id": 2427,
+    "post_count_reported": 807,
+    "mapped_research_domain": ""
+  },
+  "4713": {
+    "category_id": 4713,
+    "category_name": "VTOL",
+    "category_slug": "vtol",
+    "parent_id": 0,
+    "post_count_reported": 176,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "4714": {
+    "category_id": 4714,
+    "category_name": "VTOL",
+    "category_slug": "vtol-droneproducts",
+    "parent_id": 2426,
+    "post_count_reported": 123,
+    "mapped_research_domain": "Technology & Drone Hardware"
+  },
+  "26534": {
+    "category_id": 26534,
+    "category_name": "Walmart",
+    "category_slug": "walmart",
+    "parent_id": 0,
+    "post_count_reported": 2,
+    "mapped_research_domain": "Delivery & Logistics"
+  },
+  "25329": {
+    "category_id": 25329,
+    "category_name": "Weather",
+    "category_slug": "weather",
+    "parent_id": 0,
+    "post_count_reported": 5,
+    "mapped_research_domain": "Agriculture & Environment"
+  },
+  "24602": {
+    "category_id": 24602,
+    "category_name": "White House",
+    "category_slug": "white-house",
+    "parent_id": 0,
+    "post_count_reported": 23,
+    "mapped_research_domain": "Market Trends, Business & Regulation"
+  },
+  "29823": {
+    "category_id": 29823,
+    "category_name": "wildfire",
+    "category_slug": "wildfire",
+    "parent_id": 0,
+    "post_count_reported": 3,
+    "mapped_research_domain": "Search, Rescue & Public Safety"
+  },
+  "25175": {
+    "category_id": 25175,
+    "category_name": "World Cup",
+    "category_slug": "world-cup",
+    "parent_id": 0,
+    "post_count_reported": 23,
+    "mapped_research_domain": "Media, Education & Other Applications"
+  }
+}

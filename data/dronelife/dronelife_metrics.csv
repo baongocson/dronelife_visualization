@@ -1,0 +1,17 @@
+metric_id,post_id,metric_type,value_original,unit_original,normalized_value,normalized_unit,evidence_text,extraction_method,confidence
+M_112057_01,112057,payload,400,kilograms,400.0,kg,Carrying approximately 400 kilograms (882 pounds) of cargo or four passengers.,contextual_sentence_regex_v1,high
+M_112057_02,112057,flight_range,300,kilometers,300.0,km,Flying distances of up to 300 kilometers (186 miles).,contextual_sentence_regex_v1,high
+M_111928_01,111928,payload,8.8,pound,3.9916,kg,"The company’s Sky2 drone features an 8.8-pound payload capacity, sufficient to carry family-sized meals, including large pizzas.",contextual_sentence_regex_v1,high
+M_111924_01,111924,delivery_time,30,minutes,30.0,minutes,"According to Wing, orders can arrive by drone in as little as 30 minutes, showing drones last mile delivery potential.",contextual_sentence_regex_v1,high
+M_111920_01,111920,flight_range,10,kilometers,10.0,km,The drone has a flight time of up to 45 minutes and a maximum range of about 10 kilometers (6.2 miles).,contextual_sentence_regex_v1,high
+M_111920_02,111920,flight_time,45,minutes,45.0,minutes,The drone has a flight time of up to 45 minutes and a maximum range of about 10 kilometers (6.2 miles).,contextual_sentence_regex_v1,high
+M_111897_01,111897,payload,10,kilograms,10.0,kg,"Using a custom-built hexacopter capable of carrying 10 kilograms (about 22 pounds) of bait per trip, technicians dropped approximately 700 kilograms (about 1,543 pounds) of bait across the island.",contextual_sentence_regex_v1,high
+M_111879_01,111879,payload,500,pounds,226.7962,kg,Elroy Air designed Chaparral to transport more than 500 pounds of cargo over distances of up to 450 miles.,contextual_sentence_regex_v1,high
+M_111879_02,111879,flight_range,450,miles,724.2048,km,Elroy Air designed Chaparral to transport more than 500 pounds of cargo over distances of up to 450 miles.,contextual_sentence_regex_v1,high
+M_111780_01,111780,payload,8.8,pounds,3.9916,kg,The aircraft can deliver payloads weighing up to 8.8 pounds.,contextual_sentence_regex_v1,high
+M_111780_02,111780,flight_range,12.4,miles,19.9559,km,"Without an additional suspended payload, it offers an observation flight range of up to 12.4 miles.",contextual_sentence_regex_v1,high
+M_111776_01,111776,flight_range,50,kilometers,50.0,km,"The aircraft offers three hours of flight time, a tactical range of 50 kilometers, and 30x optical zoom.",contextual_sentence_regex_v1,high
+M_111776_02,111776,flight_time,three,hours,180.0,minutes,"The aircraft offers three hours of flight time, a tactical range of 50 kilometers, and 30x optical zoom.",contextual_sentence_regex_v1,high
+M_111776_03,111776,flight_range,150,kilometers,150.0,km,"It offers six hours of flight time, a tactical range of 150 kilometers, and 80x zoom.",contextual_sentence_regex_v1,high
+M_111776_04,111776,flight_time,six,hours,360.0,minutes,"It offers six hours of flight time, a tactical range of 150 kilometers, and 80x zoom.",contextual_sentence_regex_v1,high
+M_111767_01,111767,payload,five,pounds,2.268,kg,"The aircraft involved was Amazon’s MK30 delivery drone, which has a maximum takeoff weight of approximately 83 pounds and can carry packages weighing up to five pounds.",contextual_sentence_regex_v1,high

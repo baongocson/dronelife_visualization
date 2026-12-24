@@ -1,0 +1,236 @@
+category_id,category_name,category_slug,parent_id,post_count_reported,mapped_research_domain
+400,News,recent-posts,0,10739,
+3968,Drone News Feeds,drone-news-feeds,0,6640,
+1543,Drone News,drone-news,0,4531,
+399,Drones in the News,drones-in-the-news,0,2520,
+16,Applications,applications,0,1417,
+270,Featured,featured,0,1339,
+2427,Enthusiasts,enthusiasts,0,892,"Media, Education & Other Applications"
+2426,Products,droneproducts,0,862,Technology & Drone Hardware
+401,Legal,legal,0,836,"Market Trends, Business & Regulation"
+2480,Business and Finance,business-and-finance,0,819,"Market Trends, Business & Regulation"
+70,Video,video,2427,807,
+266,Technology,technology,2426,772,Technology & Drone Hardware
+2787,DL Exclusive,dronelife-exclusive,0,771,
+2421,Fire and Police,fire-and-police,0,507,"Search, Rescue & Public Safety"
+20,Delivery,delivery,16,505,Delivery & Logistics
+409,Defense,defense,16,468,"Defense, Security & Dual-Use"
+1498,Amazing Footage,video-amazing-footage,70,423,
+14906,Dual Use,dual-use,0,414,"Defense, Security & Dual-Use"
+83,Agriculture,agriculture,16,351,Agriculture & Environment
+39,Law Enforcement,law-enforcement,2421,334,"Search, Rescue & Public Safety"
+2430,Featured – Safety and Security,featured-safety-and-security,0,317,"Defense, Security & Dual-Use"
+1,Uncategorized,uncategorized,0,301,
+2,Entertainment,entertainment,16,290,"Media, Education & Other Applications"
+4287,Anti-drone technology,anti-drone-technology,0,284,"Defense, Security & Dual-Use"
+4267,Feature 1,feature-1,0,279,
+2416,Featured - FAA and Regulations,featured-faa-and-regulations,0,252,"Market Trends, Business & Regulation"
+2412,Inspection,inspection,0,224,"Surveying, Mapping & Infrastructure Inspection"
+424,Education,education,16,216,"Media, Education & Other Applications"
+2429,Selected – Safety and Security,selected-safety-and-security,0,211,"Defense, Security & Dual-Use"
+7007,DJI,dji,0,210,Technology & Drone Hardware
+415,Search and Rescue,search-and-rescue,2421,180,"Search, Rescue & Public Safety"
+6718,Podcast,podcast,0,180,
+4713,VTOL,vtol,0,176,Technology & Drone Hardware
+7281,Urban Air Mobility,urban-air-mobility,0,173,Traffic & Airspace Management (UTM/AAM)
+34,Industries,industries,0,163,
+728,Before You Buy,before-you-buy-a-drone,2427,161,
+1436,Firefighter,firefighter,2421,155,"Search, Rescue & Public Safety"
+2423,Selected - FAA and Regulations,selected-faa-and-regulations,0,151,"Market Trends, Business & Regulation"
+403,Aerospace,aerospace,16,149,"Media, Education & Other Applications"
+1500,News Reports,video-news-reports,70,148,
+2944,Construction,construction,16,143,"Surveying, Mapping & Infrastructure Inspection"
+24601,C-UAS,c-uas,0,140,"Defense, Security & Dual-Use"
+4229,UTM,utm,0,139,Traffic & Airspace Management (UTM/AAM)
+406,Media,media,16,131,"Media, Education & Other Applications"
+25016,defense,defense-2,0,130,"Defense, Security & Dual-Use"
+24603,US Government,us-government,0,129,"Defense, Security & Dual-Use"
+4714,VTOL,vtol-droneproducts,2426,123,Technology & Drone Hardware
+2339,Commentary,commentary,0,121,
+6236,safety and security,safety-and-security,0,114,"Defense, Security & Dual-Use"
+2945,Mining and Aggregates,mining-and-aggregates,16,104,"Surveying, Mapping & Infrastructure Inspection"
+2461,Sponsored Content,sponsored-content,0,102,
+4268,Sensors,sensors,2426,99,Technology & Drone Hardware
+25622,Drone Manufacturing,drone-manufacturing,0,95,"Market Trends, Business & Regulation"
+2902,Drone Racing,drone-racing,0,89,"Media, Education & Other Applications"
+2415,Featured - Enthusiasts,featured-enthusiasts,0,83,"Media, Education & Other Applications"
+405,Healthcare,healthcare,16,78,Healthcare & Medical
+2500,Featured - Surveying,featured-surveying,0,77,"Surveying, Mapping & Infrastructure Inspection"
+407,Real Estate,real-estate,16,75,"Media, Education & Other Applications"
+2414,Featured - Agriculture,featured-agriculture,0,72,Agriculture & Environment
+14282,Dawn of Drones,dawn-of-drones,0,72,
+25262,Delivery,delivery-2,0,72,Delivery & Logistics
+36,Insurance,insurance,16,71,"Media, Education & Other Applications"
+23709,Public Safety,public-safety,16,71,"Search, Rescue & Public Safety"
+2459,Surveying,surveying,0,68,"Surveying, Mapping & Infrastructure Inspection"
+2499,Featured - Business,featured-business,0,67,"Market Trends, Business & Regulation"
+2418,Featured - Products,featured-products,0,65,Technology & Drone Hardware
+24923,Advanced Air Mobility,advanced-air-mobility,0,62,Traffic & Airspace Management (UTM/AAM)
+23644,Mapping,mapping,16,61,"Surveying, Mapping & Infrastructure Inspection"
+6430,Fire,fire,0,57,"Search, Rescue & Public Safety"
+4180,Fixed wing,fixed-wing,0,56,Technology & Drone Hardware
+25042,Military,military,0,56,"Defense, Security & Dual-Use"
+402,Meet the Players,meet-the-players,0,53,
+4114,Imaging,imaging,0,53,Technology & Drone Hardware
+25317,FAA,faa,0,52,"Market Trends, Business & Regulation"
+1499,Helpful Hints,video-helpful-hints,70,50,
+2424,Selected - Products,selected-products,0,50,Technology & Drone Hardware
+25543,Public Safety,public-safety-2,0,45,"Search, Rescue & Public Safety"
+729,Journalism,journalism,16,43,"Media, Education & Other Applications"
+411,Telecommunications,telecommuniocations,16,42,"Media, Education & Other Applications"
+4892,Data analytics,data-analytics,2426,41,Technology & Drone Hardware
+24968,drone technology,drone-technology,0,40,Technology & Drone Hardware
+7474,Coronavirus,coronavirus,0,39,Healthcare & Medical
+23645,Inspection,inspection-applications,16,38,"Surveying, Mapping & Infrastructure Inspection"
+25618,Europe Drone Industry,europe-drone-industry,0,38,"Market Trends, Business & Regulation"
+2420,Selected - Agriculture,selected-agriculture,0,36,Agriculture & Environment
+23474,Logistics,logistics,16,35,Delivery & Logistics
+404,Chemical,chemical,16,33,"Media, Education & Other Applications"
+3079,Colin Snow,insights-into-the-drone-industrys-companies-people-and-products,0,33,
+6515,Conservation,conservation,0,33,Agriculture & Environment
+3206,Droneii,droneii,0,32,"Market Trends, Business & Regulation"
+23590,NDAA Compliant,ndaa-compliant,0,31,"Defense, Security & Dual-Use"
+25335,BVLOS,bvlos,0,31,"Market Trends, Business & Regulation"
+4116,Thermal imaging,thermal-imaging,0,30,Technology & Drone Hardware
+4136,Multi-rotor,multi-rotor,0,30,Technology & Drone Hardware
+2950,Top 5,top-5,0,29,
+1350,Ready to Fly,ready-to-fly,2427,27,
+25617,European Union,european-union,0,27,"Market Trends, Business & Regulation"
+23475,AI,ai,0,26,Technology & Drone Hardware
+25058,battery technology,battery-technology,0,26,Technology & Drone Hardware
+4884,Transportation,transportation,34,24,Traffic & Airspace Management (UTM/AAM)
+25278,Security,security,0,24,"Defense, Security & Dual-Use"
+25318,Policy,policy,0,24,"Market Trends, Business & Regulation"
+7282,Smart Cities,smart-cities,0,23,Traffic & Airspace Management (UTM/AAM)
+23599,Japan Drone Industry,japan-drone-industry,0,23,"Market Trends, Business & Regulation"
+23600,Japan Drone News,japan-drone-news,0,23,"Market Trends, Business & Regulation"
+24602,White House,white-house,0,23,"Market Trends, Business & Regulation"
+25175,World Cup,world-cup,0,23,"Media, Education & Other Applications"
+25695,emergency response,emergency-response,0,23,"Search, Rescue & Public Safety"
+2422,Selected - Enthusiasts,selected-enthusiasts,0,22,"Media, Education & Other Applications"
+8568,Survey,survey,0,22,"Surveying, Mapping & Infrastructure Inspection"
+25217,Research,research,0,22,"Media, Education & Other Applications"
+2458,Mining and Construction,mining-and-construction,0,21,"Surveying, Mapping & Infrastructure Inspection"
+24891,infrastructure,infrastructure,0,21,"Surveying, Mapping & Infrastructure Inspection"
+25121,Cargo,cargo,0,21,Delivery & Logistics
+408,Auto,auto,16,20,"Media, Education & Other Applications"
+1862,training,training,0,20,"Media, Education & Other Applications"
+26447,drone security,drone-security,0,20,"Defense, Security & Dual-Use"
+25742,Mapping Technology,mapping-technology,0,19,"Surveying, Mapping & Infrastructure Inspection"
+6238,Mining,mining,0,18,"Surveying, Mapping & Infrastructure Inspection"
+24271,Heavy Lift,heavy-lift,0,18,Delivery & Logistics
+25531,UK Drone Industry,uk-drone-industry,0,18,"Market Trends, Business & Regulation"
+25565,Disaster Response,disaster-response,0,18,"Search, Rescue & Public Safety"
+24969,drone parts,drone-parts,0,16,Technology & Drone Hardware
+25155,Air Taxi,air-taxi,0,16,Traffic & Airspace Management (UTM/AAM)
+25340,UK Drone Space,uk-drone-space,0,16,"Market Trends, Business & Regulation"
+410,Pharmaceutical,pharmaceutical,16,15,Healthcare & Medical
+1863,services,services,0,15,"Market Trends, Business & Regulation"
+25199,Supply Chains,supply-chains,0,15,Delivery & Logistics
+26196,Regulation,regulation,0,15,"Market Trends, Business & Regulation"
+2498,Featured - Mining,featured-mining,0,14,"Surveying, Mapping & Infrastructure Inspection"
+25422,Medical Delivery,medical-delivery,0,14,Delivery & Logistics
+25081,Autonomous,autonomous,0,13,Technology & Drone Hardware
+28012,DFR,dfr,0,13,"Search, Rescue & Public Safety"
+25261,Medical,medical,16,12,Healthcare & Medical
+26553,Blue UAS,blue-uas,0,12,"Defense, Security & Dual-Use"
+24108,Drone Swarms,drone-swarms,0,11,Technology & Drone Hardware
+24896,seadrones,seadrones,0,11,Technology & Drone Hardware
+25297,Long Range,long-range,0,11,Technology & Drone Hardware
+25374,Canada,canada,0,11,
+25528,eVTOL,evtol,0,11,Traffic & Airspace Management (UTM/AAM)
+26599,First Responder,first-responder,0,11,"Search, Rescue & Public Safety"
+2475,Highlighted,highlighted,0,10,
+7312,Autonomous Cars,autonomous-cars,0,10,Traffic & Airspace Management (UTM/AAM)
+23553,India Drone News,india-drone-news,0,10,"Market Trends, Business & Regulation"
+23554,India Drone Industry,india-drone-industry,0,10,"Market Trends, Business & Regulation"
+24197,LiDAR,lidar,0,10,"Surveying, Mapping & Infrastructure Inspection"
+25336,State Policy,state-policy,0,10,"Market Trends, Business & Regulation"
+25635,Canadian Drone Industry,canadian-drone-industry,0,10,"Market Trends, Business & Regulation"
+28230,Police,police,0,10,"Search, Rescue & Public Safety"
+6543,Airmap,airmap,0,9,Traffic & Airspace Management (UTM/AAM)
+24157,Cameras,cameras,0,9,Technology & Drone Hardware
+24897,ocean,ocean,0,8,Agriculture & Environment
+25159,JUIDA,juida,0,8,Technology & Drone Hardware
+25423,Asia,asia,0,8,
+25970,Sprayer Drones,sprayer-drones,0,8,Agriculture & Environment
+27491,Energy,energy,0,8,"Surveying, Mapping & Infrastructure Inspection"
+2425,Selected - Real Estate,selected-real-estate,0,7,"Media, Education & Other Applications"
+3205,Mike Winn,guest-contribution-from-mike-winn-ceo-dronedeploy,0,7,
+2419,Featured - Real Estate,featured-real-estate,0,6,"Media, Education & Other Applications"
+23842,Drone Shows,drone-shows,16,6,"Media, Education & Other Applications"
+23855,Digital Twins,digital-twins,0,6,"Surveying, Mapping & Infrastructure Inspection"
+24749,Drone Shows,drone-shows-2,0,6,"Media, Education & Other Applications"
+24967,brushless motors,brushless-motors,0,6,Technology & Drone Hardware
+24993,sensors,sensors-2,0,6,Technology & Drone Hardware
+25066,Recreation,recreation,16,6,"Media, Education & Other Applications"
+25129,Oceans,oceans,0,6,Agriculture & Environment
+26194,State Legislation,state-legislation,0,6,"Market Trends, Business & Regulation"
+26195,State Government,state-government,0,6,"Market Trends, Business & Regulation"
+27076,Ukraine Drones,ukraine-drones,0,6,"Defense, Security & Dual-Use"
+24184,GNSS Technology,gnss-technology,0,5,Technology & Drone Hardware
+24762,Networking,networking,0,5,Technology & Drone Hardware
+24981,Rescue,rescue,0,5,"Search, Rescue & Public Safety"
+25017,Artificial Intelligence,artificial-intelligence,0,5,Technology & Drone Hardware
+25128,Ports,ports,0,5,Traffic & Airspace Management (UTM/AAM)
+25329,Weather,weather,0,5,Agriculture & Environment
+25805,Farming Drones,farming-drones,0,5,Agriculture & Environment
+26232,drone fleets,drone-fleets,0,5,Technology & Drone Hardware
+27670,Environmental Research,environmental-research,0,5,Agriculture & Environment
+4838,Netcapital,netcapital,0,4,"Market Trends, Business & Regulation"
+24979,education,education-2,0,4,"Media, Education & Other Applications"
+25080,Passenger,passenger,0,4,Traffic & Airspace Management (UTM/AAM)
+25223,congress,congress,0,4,"Market Trends, Business & Regulation"
+25296,Propulsion Systems,propulsion-systems,0,4,Technology & Drone Hardware
+25316,Testing,testing,0,4,Technology & Drone Hardware
+25324,communications,communications,0,4,Technology & Drone Hardware
+25428,DCMA,dcma,0,4,"Defense, Security & Dual-Use"
+25795,connectivity,connectivity,0,4,Technology & Drone Hardware
+3869,Jonathan Evans,jonathan-evans,0,3,
+24183,GNSS Antennas,gnss-antennas,0,3,Technology & Drone Hardware
+25399,fleet management,fleet-management,0,3,Technology & Drone Hardware
+25796,satellite technology,satellite-technology,0,3,Technology & Drone Hardware
+26923,DHS,dhs,0,3,"Defense, Security & Dual-Use"
+27387,Software,software,0,3,Technology & Drone Hardware
+27492,utilities,utilities,0,3,"Surveying, Mapping & Infrastructure Inspection"
+27574,dispatch,dispatch,0,3,"Search, Rescue & Public Safety"
+27811,photogrammetry,photogrammetry,0,3,"Surveying, Mapping & Infrastructure Inspection"
+28229,Indian Drone Technology,indian-drone-technology,0,3,Technology & Drone Hardware
+28481,scanning,scanning,0,3,"Surveying, Mapping & Infrastructure Inspection"
+28541,Cellular Networks,cellular-networks,0,3,Technology & Drone Hardware
+29823,wildfire,wildfire,0,3,"Search, Rescue & Public Safety"
+24877,Photography,photography,16,2,"Media, Education & Other Applications"
+24878,8K,8k,0,2,Technology & Drone Hardware
+24980,drone contests,drone-contests,0,2,"Media, Education & Other Applications"
+25458,FPV,fpv,0,2,Technology & Drone Hardware
+25731,Arctic,arctic,0,2,Agriculture & Environment
+26534,Walmart,walmart,0,2,Delivery & Logistics
+26582,Tethered Drone,tethered-drone,0,2,Technology & Drone Hardware
+27005,radar,radar,0,2,Technology & Drone Hardware
+27362,robots,robots,0,2,Technology & Drone Hardware
+27671,Ecology,ecology,0,2,Agriculture & Environment
+29184,Remote ID,remote-id,0,2,Traffic & Airspace Management (UTM/AAM)
+2417,Featured - HomePage,featured-homepage,0,1,
+7315,Honda concept car,honda-concept-car,0,1,Traffic & Airspace Management (UTM/AAM)
+25188,Guest Posts,guest-posts,0,1,
+25295,Hybrid,hybrid,0,1,Technology & Drone Hardware
+25366,Korea Drone Industry,korea-drone-industry,0,1,"Market Trends, Business & Regulation"
+25406,film drones,film-drones,0,1,"Media, Education & Other Applications"
+26218,POV Drones,pov-drones,0,1,Technology & Drone Hardware
+26812,hunting,hunting,0,1,"Media, Education & Other Applications"
+27901,Expos and Drone Shows,expos-and-drone-shows,0,1,"Media, Education & Other Applications"
+27943,underwater drones,underwater-drones,0,1,Technology & Drone Hardware
+28205,Hybrid Powertrains,hybrid-powertrains,0,1,Technology & Drone Hardware
+29252,Corporate News,corporate-news,0,1,"Market Trends, Business & Regulation"
+29865,Launching,launching,0,1,Technology & Drone Hardware
+29866,Launch Technology,launch-technology,0,1,Technology & Drone Hardware
+31050,ATC,atc,0,1,Traffic & Airspace Management (UTM/AAM)
+31179,Australia,australia,0,1,
+31180,Australian Drone Industry,australian-drone-industry,0,1,"Market Trends, Business & Regulation"
+31181,Environmental Science,environmental-science,0,1,Agriculture & Environment
+31182,Outdoors,outdoors,0,1,"Media, Education & Other Applications"
+4115,TeAX,teax,0,0,Technology & Drone Hardware
+6544,Sebastian Barbiarz,sebastian-barbiarz,0,0,
+7313,Honda self driving car,honda-self-driving-car,0,0,Traffic & Airspace Management (UTM/AAM)
+7314,CES Honda,ces-honda,0,0,Traffic & Airspace Management (UTM/AAM)
+27490,Energ,energ,0,0,"Surveying, Mapping & Infrastructure Inspection"
