@@ -252,3 +252,28 @@ Bộ dữ liệu phải:
 - Không có dữ liệu giả.
 
 Bắt đầu bằng giai đoạn 1. Không tự động chuyển sang crawl toàn bộ nếu chưa kiểm tra chất lượng dữ liệu thử nghiệm.
+
+# log_03
+
+- **Ngày** 30/12/2026
+- **Công cụ** Codex, PowerShell, Python 3.12.9, pandas 3.0.6 và verifier cục bộ.
+- **Yêu cầu** “Đọc file docs/lo_trinh_va_prompt.md, áp dụng quy ước chung ở mục 00 và thực hiện đầy đủ giai đoạn 01 giúp tôi.”
+- **Đầu ra** [Bốn câu hỏi nghiên cứu](../docs/research_questions.md), [kiểm kê và từ điển dữ liệu](../docs/data_dictionary.md), [script chỉ đọc](../src/00_inventory.py) và [phụ thuộc](../requirements.txt).
+- **Kiểm chứng** Chạy `python src/00_inventory.py`, `python -m jupyter --version` và kiểm tra gói bằng importlib.metadata. So tự động tên và số ô trống của 61 cột, 13 dòng năm và các liên kết tài liệu. Kiểm tra khóa, ID nguồn và quan hệ đạt. Cả 100 bài thử nằm trong 11.574 bài full.
+- **Giới hạn** Chạy lại hàm run_verification trên bản sao tạm với raw_sanitized_full.jsonl, 20 bài, seed 2026. Mục kiểm tra mẫu khớp báo cáo hiện có, 20/20 đạt nhưng mẫu không chứa thông số. checks_ok chưa đối chiếu nhãn lĩnh vực và triển khai. Chưa đánh giá mẫu thủ công, chạy notebook hoặc thao tác Power BI ở bước này.
+
+# log_04
+
+- **Ngày** 30/12/2026
+- **Yêu cầu** “Đọc file docs/lo_trinh_va_prompt.md, áp dụng quy ước chung ở mục 00 và thực hiện đầy đủ giai đoạn 02 giúp tôi. Đối chiếu từng dòng trong review_50.csv với dữ liệu JSONL gốc, không tự điền các cột manual và chưa chạy lại 01_clean.py.”
+- **Công cụ** Codex, PowerShell và Python chạy ngoại tuyến qua `python -B -` với csv, json và hàm clean_html_to_text của crawler.
+- **Đầu ra** [Phiếu 50 dòng](../data/review/review_working.csv), [bảng 33 dòng nguồn đã gộp](../data/review/merged_sources.csv) và [kết quả cùng hướng dẫn](../docs/review_findings.md).
+- **Kiểm chứng** So từng khóa với CSV và JSONL full. Đọc lại bản xuất, kiểm tra đủ 50 khóa, 1.150 ô gốc giữ nguyên và 50 trích đoạn AI khớp toàn văn. Rà riêng 5 chi phí, 1 lỗi thời gian và 16 nhóm gộp. Có 10 dòng ưu tiên trong mẫu. Đây là đề xuất AI chờ nhóm đánh giá. Không chạy script làm sạch hoặc thay đổi nguồn.
+
+# log_05
+
+- **Ngày** 30/12/2026
+- **Yêu cầu** “Vậy bạn thực hiện kiểm tra mở rộng như đề xuất trên giúp tôi, đặc biệt là toàn bộ 53 bài giao thông đường bộ, 223 thông số cần review và tìm thêm những bài bị bỏ sót trong toàn văn JSONL trước khi sang giai đoạn 03.”
+- **Công cụ** Codex, PowerShell, Python, Ruff. Chạy ngoại tuyến `python -B src/00_inventory.py` và `python -B src/02_extended_review.py` với thư mục đích mới.
+- **Đầu ra** [Báo cáo mở rộng](../docs/extended_review.md), [script kiểm tra](../src/02_extended_review.py) và 10 CSV trong [thư mục review mở rộng](../data/review/extended).
+- **Kiểm chứng** So toàn bộ 11.574 bài, 1.046 ID trích dẫn gốc và 1.029 dòng sạch. Kiểm tra tập khóa 53 bài và 223 thông số, 16 thời gian giao hợp lệ, 5 chi phí và 33 dòng nguồn gộp. Hai lượt sàng lọc và rà bổ sung có 102 ứng viên mới. Đã so các file xuất lại, bằng chứng, đường dẫn, cột thủ công và Git diff. Đây là đề xuất AI. Chưa thực hiện giai đoạn 03.
